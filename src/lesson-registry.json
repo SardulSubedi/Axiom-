@@ -1,0 +1,3827 @@
+[
+  {
+    "id": "F01",
+    "title": "Counting objects",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [],
+    "objective": "Counting objects — demonstrate the concept or technique independently.",
+    "explanation": "Count each object exactly once. The last number spoken is the total, regardless of arrangement.",
+    "worked": "Three dots plus two dots shown together: count 1,2,3,4,5 → 5.",
+    "guided": "Count four dots in a row and two below; point to each once → 6.",
+    "independent": "Count seven displayed dots → 7.",
+    "generator": "Draw 0–12 distinct objects, shuffle positions; grade count. If off by one, suggest marking each object once."
+  },
+  {
+    "id": "F02",
+    "title": "Zero and natural numbers",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F01"
+    ],
+    "objective": "Zero and natural numbers — demonstrate the concept or technique independently.",
+    "explanation": "Zero represents none. Counting numbers extend by one each time; in this curriculum natural numbers include zero.",
+    "worked": "An empty basket contains 0 apples; adding one makes 1.",
+    "guided": "A group has no members; how many? None means 0.",
+    "independent": "Number immediately after 9 → 10.",
+    "generator": "Generate empty/nonempty groups and successors 0–30. Do not treat zero as absence of an answer."
+  },
+  {
+    "id": "F03",
+    "title": "Counting forward and backward",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F02"
+    ],
+    "objective": "Counting forward and backward — demonstrate the concept or technique independently.",
+    "explanation": "Moving one position forward increases a whole number by one; backward decreases it by one until zero.",
+    "worked": "7,8,9,10 forward; 10,9,8,7 backward.",
+    "guided": "Fill 14,13,__,11; one less than 13 is 12.",
+    "independent": "8,9,__,11 → 10.",
+    "generator": "Use 0–100, one blank, no negative values yet. Show number-line direction after errors."
+  },
+  {
+    "id": "F04",
+    "title": "Comparing quantities",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F03"
+    ],
+    "objective": "Comparing quantities — demonstrate the concept or technique independently.",
+    "explanation": "More objects means a greater count; fewer means smaller. Equal counts need not have identical arrangements.",
+    "worked": "Compare 5 and 8: 5 < 8.",
+    "guided": "Which is larger, 12 or 9? Count onward from 9 → 12.",
+    "independent": "Choose <, =, or > for 6 and 6 → =.",
+    "generator": "Compare 0–100; render relation signs. If reversed, explain open side faces larger number."
+  },
+  {
+    "id": "F05",
+    "title": "Number line",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F03"
+    ],
+    "objective": "Number line — demonstrate the concept or technique independently.",
+    "explanation": "A number line represents numbers in order with equal spacing. Moving right increases value.",
+    "worked": "A point two ticks right of 4 is 6.",
+    "guided": "Start at 8, move three left: 7,6,5 → 5.",
+    "independent": "Start 3, move four right → 7.",
+    "generator": "Integer ticks 0–30, labeled scale, stay in bounds. Never infer value from pixel positions alone."
+  },
+  {
+    "id": "F06",
+    "title": "Ordering numbers",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F04",
+      "F05"
+    ],
+    "objective": "Ordering numbers — demonstrate the concept or technique independently.",
+    "explanation": "Compare values and place them from least to greatest or greatest to least.",
+    "worked": "7,2,9 ascending: 2,7,9.",
+    "guided": "Order 13,8,11; find smallest first → 8,11,13.",
+    "independent": "Order 20,4,12 descending → 20,12,4.",
+    "generator": "Three to five unique nonnegative integers; grade ordered sequence; specify direction."
+  },
+  {
+    "id": "F07",
+    "title": "Grouping into tens",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F01"
+    ],
+    "objective": "Grouping into tens — demonstrate the concept or technique independently.",
+    "explanation": "Ten ones form one group of ten. A group can be counted as ten instead of counting each object.",
+    "worked": "Two bundles of ten and three loose ones make 23.",
+    "guided": "Three bundles and four loose ones: 30 + 4 → 34.",
+    "independent": "Five tens and two ones → 52.",
+    "generator": "Visual bundles 0–9 and loose 0–9; distinguish number of bundles from total."
+  },
+  {
+    "id": "F08",
+    "title": "Ones and tens",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F07"
+    ],
+    "objective": "Ones and tens — demonstrate the concept or technique independently.",
+    "explanation": "The rightmost digit represents ones, the next represents tens. A digit's value depends on its position.",
+    "worked": "In 47, 4 means 40 and 7 means 7.",
+    "guided": "What is the value of 6 in 63? Six tens → 60.",
+    "independent": "Value of 2 in 82 → 2.",
+    "generator": "Generate 10–99; ask digit, place or value explicitly. Distinguish 6 from 60."
+  },
+  {
+    "id": "F09",
+    "title": "Hundreds and thousands",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F08"
+    ],
+    "objective": "Hundreds and thousands — demonstrate the concept or technique independently.",
+    "explanation": "Ten tens form one hundred; ten hundreds form one thousand. Each position to the left is worth ten times as much.",
+    "worked": "3,752 = 3,000 + 700 + 50 + 2.",
+    "guided": "Value of 8 in 1,842: eight hundreds → 800.",
+    "independent": "Value of 4 in 4,019 → 4,000.",
+    "generator": "Integers 100–9,999; include interior zeroes; use plain language for position."
+  },
+  {
+    "id": "F10",
+    "title": "Expanded form",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F09"
+    ],
+    "objective": "Expanded form — demonstrate the concept or technique independently.",
+    "explanation": "A number equals the sum of the values of its digits. Zero positions contribute zero.",
+    "worked": "506 = 500 + 0 + 6.",
+    "guided": "Build 2,000 + 300 + 9 → 2,309.",
+    "independent": "700 + 40 + 2 → 742.",
+    "generator": "Build/decompose up to 9,999. Accept omitted zero terms when not requested; distinguish 2,039 from 2,309."
+  },
+  {
+    "id": "F11",
+    "title": "Comparing multidigit numbers",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F09",
+      "F04"
+    ],
+    "objective": "Comparing multidigit numbers — demonstrate the concept or technique independently.",
+    "explanation": "Compare digit counts first for nonnegative integers; when equal, compare digits left to right.",
+    "worked": "731 > 729 because hundreds match and tens differ.",
+    "guided": "Compare 1,005 and 999; four digits versus three → 1,005.",
+    "independent": "Larger of 4,098 and 4,089 → 4,098.",
+    "generator": "Pairs up to 99,999, emphasize shared prefixes; ignore leading zeroes."
+  },
+  {
+    "id": "F12",
+    "title": "Regrouping",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F07",
+      "F10"
+    ],
+    "objective": "Regrouping — demonstrate the concept or technique independently.",
+    "explanation": "Trade ten of one place for one of the next place without changing total value.",
+    "worked": "13 ones = 1 ten and 3 ones.",
+    "guided": "Two tens and 14 ones → 3 tens and 4 ones → 34.",
+    "independent": "4 hundreds and 12 tens → 520.",
+    "generator": "Generate 10–19 units at a place, regroup exactly. Do not concatenate counts as digits."
+  },
+  {
+    "id": "F13",
+    "title": "Odd and even",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F01",
+      "F03"
+    ],
+    "objective": "Odd and even — demonstrate the concept or technique independently.",
+    "explanation": "An even number can be grouped into pairs with none left over. An odd number leaves one.",
+    "worked": "8 makes four pairs; 9 makes four pairs plus one.",
+    "guided": "Pair 11 objects → one left → odd.",
+    "independent": "Is 24 odd or even? → even.",
+    "generator": "Integers 0–100, then use final digit; zero is even. Pairing diagram remediation."
+  },
+  {
+    "id": "F14",
+    "title": "Skip counting",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F07"
+    ],
+    "objective": "Skip counting — demonstrate the concept or technique independently.",
+    "explanation": "Repeatedly adding an equal amount creates a counting pattern.",
+    "worked": "Counting by 5: 5,10,15,20.",
+    "guided": "Complete 12,15,18,__ by adding 3 → 21.",
+    "independent": "4,8,12,__ → 16.",
+    "generator": "Steps 2–10, starts 0–20; fixed-step sequences with direction stated."
+  },
+  {
+    "id": "F15",
+    "title": "Equality and the equals sign",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F01"
+    ],
+    "objective": "Equality and the equals sign — demonstrate the concept or technique independently.",
+    "explanation": "The equals sign means both sides represent the same value. It does not mean 'write an answer next'.",
+    "worked": "3 + 2 = 4 + 1 because both are 5.",
+    "guided": "Is 6 = 2 + 4? Count both sides → yes.",
+    "independent": "True or false: 2 + 3 = 6 → false.",
+    "generator": "Small visual counts and sums, two sides. Use balance metaphor and correct operation-only misconceptions."
+  },
+  {
+    "id": "F16",
+    "title": "Addition and subtraction notation",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F05",
+      "F15"
+    ],
+    "objective": "Addition and subtraction notation — demonstrate the concept or technique independently.",
+    "explanation": "Plus combines quantities or increases a number. Minus removes quantities or moves left; the expression describes an operation.",
+    "worked": "4 + 2 means start at 4 and move right twice → 6; 6 − 2 returns 4.",
+    "guided": "Show 7 − 3 on the number line → 4.",
+    "independent": "5 + 3 → 8.",
+    "generator": "Operands 0–10 with nonnegative differences. Distinguish plus from minus."
+  },
+  {
+    "id": "F17",
+    "title": "Missing number sentences",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F16"
+    ],
+    "objective": "Missing number sentences — demonstrate the concept or technique independently.",
+    "explanation": "A blank can stand for an unknown value. Find the value that makes the equality true.",
+    "worked": "3 + □ = 7; count four steps from 3 to 7 → 4.",
+    "guided": "□ + 2 = 8; remove 2 from 8 → 6.",
+    "independent": "5 + □ = 9 → 4.",
+    "generator": "Single missing term in small addition; grade missing term not total."
+  },
+  {
+    "id": "F18",
+    "title": "Doubles",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F16"
+    ],
+    "objective": "Doubles — demonstrate the concept or technique independently.",
+    "explanation": "Doubling means adding a quantity to itself. Equal groups can be combined.",
+    "worked": "6 + 6 = 12.",
+    "guided": "Double 8: count 8 more from 8 → 16.",
+    "independent": "Double 7 → 14.",
+    "generator": "Values 0–12; mix visual pairs and symbols. Do not add two instead of doubling."
+  },
+  {
+    "id": "F19",
+    "title": "Halves of even numbers",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F18",
+      "F13"
+    ],
+    "objective": "Halves of even numbers — demonstrate the concept or technique independently.",
+    "explanation": "Halving splits an even whole into two equal whole-number groups. It reverses doubling.",
+    "worked": "Half of 14 is 7, since 7 + 7 = 14.",
+    "guided": "Half of 18: what doubles to 18? → 9.",
+    "independent": "Half of 24 → 12.",
+    "generator": "Even integers 0–40; no odd inputs until fractions. Explain equal sharing."
+  },
+  {
+    "id": "F20",
+    "title": "Complements to ten",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F16",
+      "F07"
+    ],
+    "objective": "Complements to ten — demonstrate the concept or technique independently.",
+    "explanation": "A complement is the amount needed to reach a target. Pairs making ten are useful anchors.",
+    "worked": "8 needs 2 to make 10.",
+    "guided": "What goes with 6 to make 10? Count 7,8,9,10 → 4.",
+    "independent": "10 − 3 → 7.",
+    "generator": "0–10; switch missing addend and difference forms. Review ten-frame representation."
+  },
+  {
+    "id": "F21",
+    "title": "Complements to 100",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F20",
+      "F10"
+    ],
+    "objective": "Complements to 100 — demonstrate the concept or technique independently.",
+    "explanation": "Find the remaining amount to the next hundred by completing tens, then hundreds.",
+    "worked": "63 needs 7 to reach 70 and 30 more to reach 100 → 37.",
+    "guided": "From 78 to 80 is 2, then 20 to 100 → 22.",
+    "independent": "100 − 46 → 54.",
+    "generator": "0–100 inclusive; use counting-up method; include exact tens."
+  },
+  {
+    "id": "F22",
+    "title": "Rounding to nearest ten",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F11",
+      "F05"
+    ],
+    "objective": "Rounding to nearest ten — demonstrate the concept or technique independently.",
+    "explanation": "Choose the closest multiple of ten. For nonnegative midpoint ties, round upward.",
+    "worked": "47 is 3 from 50 and 7 from 40 → 50.",
+    "guided": "Round 65: equally far from 60 and 70, tie goes up → 70.",
+    "independent": "Round 83 to nearest ten → 80.",
+    "generator": "0–999, include ties and boundaries. Clarify nearest versus always rounding upward."
+  },
+  {
+    "id": "F23",
+    "title": "Rounding hundreds and thousands",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F22",
+      "F09"
+    ],
+    "objective": "Rounding hundreds and thousands — demonstrate the concept or technique independently.",
+    "explanation": "Choose the closest multiple of the stated place, not the closest ten.",
+    "worked": "1,249 to nearest hundred is 1,200; to nearest thousand is 1,000.",
+    "guided": "Round 1,650 to nearest hundred; midpoint → 1,700.",
+    "independent": "Round 2,560 to nearest thousand → 3,000.",
+    "generator": "Up to 99,999; ask place explicitly; handle carrying across digits."
+  },
+  {
+    "id": "F24",
+    "title": "Simple patterns",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F14",
+      "F17"
+    ],
+    "objective": "Simple patterns — demonstrate the concept or technique independently.",
+    "explanation": "A pattern follows a stated rule. Use the rule, not just a guess based on the last number.",
+    "worked": "2,4,6,8 follows +2 → 10.",
+    "guided": "3,6,9,__ follows +3 → 12.",
+    "independent": "Pattern repeats red,blue,blue; red,blue,__ → blue.",
+    "generator": "State or constrain rule family (arithmetic/repeated visual); avoid ambiguous arbitrary sequences."
+  },
+  {
+    "id": "F25",
+    "title": "Parentheses and grouped quantities",
+    "version": 1,
+    "worldId": "F",
+    "prerequisites": [
+      "F15",
+      "F16"
+    ],
+    "objective": "Parentheses and grouped quantities — demonstrate the concept or technique independently.",
+    "explanation": "Parentheses identify a group to evaluate as a unit. They may change the meaning of a calculation.",
+    "worked": "8 − (3 + 2) = 8 − 5 = 3.",
+    "guided": "Evaluate 9 − (4 + 1): inside is 5 → 4.",
+    "independent": "7 − (2 + 1) → 4.",
+    "generator": "Small addition/subtraction groups; nonnegative results; explain which group comes first."
+  },
+  {
+    "id": "A01",
+    "title": "Single-digit addition",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "F16",
+      "F20"
+    ],
+    "objective": "Single-digit addition — demonstrate the concept or technique independently.",
+    "explanation": "Combine two groups or count forward from the larger addend. Addition can be reordered.",
+    "worked": "3 + 5 = 5 + 3 = 8.",
+    "guided": "4 + 6: start at 6, count four → 10.",
+    "independent": "7 + 2 → 9.",
+    "generator": "0–9 operands; mix order; use dots or number line in feedback."
+  },
+  {
+    "id": "A02",
+    "title": "Make ten to add",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A01",
+      "F20"
+    ],
+    "objective": "Make ten to add — demonstrate the concept or technique independently.",
+    "explanation": "Break one addend into the amount needed to reach ten and the leftover.",
+    "worked": "8 + 7 = 8 + 2 + 5 = 15.",
+    "guided": "9 + 6: 9 + 1 + 5 → 15.",
+    "independent": "7 + 8 → 15.",
+    "generator": "Operands 5–9 with sum >10; require distinct prompt pairs; hint complement first."
+  },
+  {
+    "id": "A03",
+    "title": "Near doubles",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A01",
+      "F18"
+    ],
+    "objective": "Near doubles — demonstrate the concept or technique independently.",
+    "explanation": "Use a known double, adjusting for the difference between neighboring numbers.",
+    "worked": "6 + 7 = 6 + 6 + 1 = 13.",
+    "guided": "8 + 9: double 8 then add 1 → 17.",
+    "independent": "5 + 6 → 11.",
+    "generator": "Pairs differing by 1–2, small digits; do not double both and add difference twice."
+  },
+  {
+    "id": "A04",
+    "title": "Adding tens and hundreds",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A01",
+      "F10"
+    ],
+    "objective": "Adding tens and hundreds — demonstrate the concept or technique independently.",
+    "explanation": "Add like place values by adding their counts, then restoring the place.",
+    "worked": "30 + 40 = 7 tens = 70.",
+    "guided": "200 + 500 = 7 hundreds → 700.",
+    "independent": "60 + 20 → 80.",
+    "generator": "Multiples of 10 or 100, totals may cross next place; explain unit count."
+  },
+  {
+    "id": "A05",
+    "title": "Two-digit plus one digit without carrying",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A04",
+      "F10"
+    ],
+    "objective": "Two-digit plus one digit without carrying — demonstrate the concept or technique independently.",
+    "explanation": "Separate the tens and ones and add to the ones when they stay below ten.",
+    "worked": "43 + 5 = 40 + 8 = 48.",
+    "guided": "62 + 7: 2 + 7 = 9 → 69.",
+    "independent": "31 + 6 → 37.",
+    "generator": "Two-digit n and digit d, ones+d≤9. Do not add digit to tens."
+  },
+  {
+    "id": "A06",
+    "title": "Two-digit plus one digit with carrying",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A05",
+      "A02",
+      "F12"
+    ],
+    "objective": "Two-digit plus one digit with carrying — demonstrate the concept or technique independently.",
+    "explanation": "Make the next ten, then add remaining units.",
+    "worked": "47 + 8 = 47 + 3 + 5 = 55.",
+    "guided": "68 + 7: +2 then +5 → 75.",
+    "independent": "56 + 9 → 65.",
+    "generator": "ones+d≥10, n up to 99, include 99+1. Feedback on split and carried ten."
+  },
+  {
+    "id": "A07",
+    "title": "Two-digit addition without carrying",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A04",
+      "A05"
+    ],
+    "objective": "Two-digit addition without carrying — demonstrate the concept or technique independently.",
+    "explanation": "Add the tens and ones separately or add the second number in chunks.",
+    "worked": "34 + 25 = 34 + 20 + 5 = 59.",
+    "guided": "42 + 36: +30 then +6 → 78.",
+    "independent": "51 + 28 → 79.",
+    "generator": "Both two-digit; no ones carry; allow hundred carry if explicitly banded."
+  },
+  {
+    "id": "A08",
+    "title": "Two-digit addition with carrying",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A06",
+      "A07"
+    ],
+    "objective": "Two-digit addition with carrying — demonstrate the concept or technique independently.",
+    "explanation": "Add the tens first, then complete the next ten with remaining ones.",
+    "worked": "47 + 86 = 47 + 80 + 6 = 127 + 6 = 133.",
+    "guided": "58 + 27: 58 + 20 = 78; +2+5 → 85.",
+    "independent": "76 + 59 → 135.",
+    "generator": "Two-digit operands with ones sum≥10; include total above 100. Correct missed carried ten."
+  },
+  {
+    "id": "A09",
+    "title": "Three-digit addition",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A08",
+      "F09"
+    ],
+    "objective": "Three-digit addition — demonstrate the concept or technique independently.",
+    "explanation": "Add hundreds, tens and ones successively, holding one running total.",
+    "worked": "387 + 596 = 387 + 500 + 90 + 6 = 983.",
+    "guided": "246 + 375: 546,616,621 → 621.",
+    "independent": "583 + 249 → 832.",
+    "generator": "100–999; start with no carry, then multiple carries; constrain running steps."
+  },
+  {
+    "id": "A10",
+    "title": "Addition by compensation",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A08",
+      "F22"
+    ],
+    "objective": "Addition by compensation — demonstrate the concept or technique independently.",
+    "explanation": "Round one addend upward or downward to an easy value, then undo the adjustment.",
+    "worked": "98 + 47 = 100 + 47 − 2 = 145.",
+    "guided": "67 + 29: +30−1 → 96.",
+    "independent": "198 + 76 → 274.",
+    "generator": "One addend near multiple of 10/100 (1–5 away); reverse correction sign if rounded down."
+  },
+  {
+    "id": "A11",
+    "title": "Multiple addends",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A09",
+      "A10"
+    ],
+    "objective": "Multiple addends — demonstrate the concept or technique independently.",
+    "explanation": "Group compatible numbers or maintain a running total. Addition order does not change the total.",
+    "worked": "27 + 48 + 73 = (27+73)+48 = 148.",
+    "guided": "16 + 39 + 24: pair 16+24=40 then +39 → 79.",
+    "independent": "35 + 19 + 65 → 119.",
+    "generator": "3–4 small operands; ensure a useful complement in introductory band; avoid treating subtraction as reorderable."
+  },
+  {
+    "id": "A12",
+    "title": "Subtraction facts",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A01",
+      "F16"
+    ],
+    "objective": "Subtraction facts — demonstrate the concept or technique independently.",
+    "explanation": "Subtraction finds what remains or the difference between two quantities; addition checks it.",
+    "worked": "9 − 4 = 5 because 4 + 5 = 9.",
+    "guided": "8 − 3: count up from 3 to 8 → 5.",
+    "independent": "7 − 6 → 1.",
+    "generator": "0≤b≤a≤12; include equal and zero. Explain minuend/subtrahend using groups."
+  },
+  {
+    "id": "A13",
+    "title": "Subtracting tens and hundreds",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A12",
+      "F10"
+    ],
+    "objective": "Subtracting tens and hundreds — demonstrate the concept or technique independently.",
+    "explanation": "Subtract the number of equal place-value groups.",
+    "worked": "70 − 30 = 4 tens = 40.",
+    "guided": "800 − 300 = 5 hundreds → 500.",
+    "independent": "90 − 60 → 30.",
+    "generator": "Multiples of 10/100; nonnegative differences. Avoid subtracting 3 ones from 70."
+  },
+  {
+    "id": "A14",
+    "title": "Two-digit minus digit without borrowing",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A12",
+      "F10"
+    ],
+    "objective": "Two-digit minus digit without borrowing — demonstrate the concept or technique independently.",
+    "explanation": "Subtract from ones while the tens stay unchanged.",
+    "worked": "58 − 3 = 50 + 5 = 55.",
+    "guided": "76 − 4: 6−4=2 → 72.",
+    "independent": "49 − 7 → 42.",
+    "generator": "Ones digit ≥ subtracted digit; explain fixed tens."
+  },
+  {
+    "id": "A15",
+    "title": "Subtract across a ten",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A14",
+      "F12",
+      "F20"
+    ],
+    "objective": "Subtract across a ten — demonstrate the concept or technique independently.",
+    "explanation": "Subtract enough to reach the lower ten, then subtract what remains.",
+    "worked": "52 − 7 = 52 − 2 − 5 = 45.",
+    "guided": "63 − 8: −3 then −5 → 55.",
+    "independent": "41 − 6 → 35.",
+    "generator": "Ones digit < subtracted digit; include exact tens. Explain borrowing as a trade, not a change in value."
+  },
+  {
+    "id": "A16",
+    "title": "Two-digit subtraction without borrowing",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A13",
+      "A14"
+    ],
+    "objective": "Two-digit subtraction without borrowing — demonstrate the concept or technique independently.",
+    "explanation": "Remove the tens and then the ones of the subtrahend.",
+    "worked": "78 − 34 = 78 − 30 − 4 = 44.",
+    "guided": "96 − 42: 96−40=56, then −2 → 54.",
+    "independent": "67 − 25 → 42.",
+    "generator": "a≥b and no ones borrowing. Correct reversed subtraction of individual digits."
+  },
+  {
+    "id": "A17",
+    "title": "Two-digit subtraction with borrowing",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A15",
+      "A16"
+    ],
+    "objective": "Two-digit subtraction with borrowing — demonstrate the concept or technique independently.",
+    "explanation": "Subtract tens first, then use the bridge across a ten.",
+    "worked": "73 − 48 = 73 − 40 − 8 = 33 − 3 − 5 = 25.",
+    "guided": "84 − 56: 34 − 6 → 28.",
+    "independent": "92 − 67 → 25.",
+    "generator": "a≥b, ones of a < ones of b; show running total; include multiples of ten."
+  },
+  {
+    "id": "A18",
+    "title": "Counting up to find a difference",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A17",
+      "F21"
+    ],
+    "objective": "Counting up to find a difference — demonstrate the concept or technique independently.",
+    "explanation": "The distance from the smaller number to the larger equals their difference.",
+    "worked": "73 − 48: 48→50 (+2), 50→70 (+20), 70→73 (+3) → 25.",
+    "guided": "91 − 78: +2 to 80, +11 to 91 → 13.",
+    "independent": "102 − 97 → 5.",
+    "generator": "Pairs with convenient bridges, up to 999. Add distances, not endpoints."
+  },
+  {
+    "id": "A19",
+    "title": "Three-digit subtraction",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A17",
+      "F09"
+    ],
+    "objective": "Three-digit subtraction — demonstrate the concept or technique independently.",
+    "explanation": "Remove hundreds, tens and ones in chunks; use counting up when close.",
+    "worked": "731 − 286 = 731−200−80−6 = 445.",
+    "guided": "602 − 179: 502−70−9 = 423.",
+    "independent": "800 − 347 → 453.",
+    "generator": "100–999, a≥b; include zeroes and repeated borrowing; keep intermediate positive."
+  },
+  {
+    "id": "A20",
+    "title": "Subtraction by compensation",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A17",
+      "F22"
+    ],
+    "objective": "Subtraction by compensation — demonstrate the concept or technique independently.",
+    "explanation": "Subtract a rounded easy value, then return any excess that was removed.",
+    "worked": "73 − 29 = 73 − 30 + 1 = 44.",
+    "guided": "156 − 98: −100+2 → 58.",
+    "independent": "82 − 39 → 43.",
+    "generator": "Subtrahend near tens/hundreds; when rounding up, add difference back. Common error subtracting again."
+  },
+  {
+    "id": "A21",
+    "title": "Complements to 1,000",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A19",
+      "F21"
+    ],
+    "objective": "Complements to 1,000 — demonstrate the concept or technique independently.",
+    "explanation": "Count up to the next ten, hundred, then thousand; sum the increments.",
+    "worked": "1,000 − 637: +3+60+300 = 363.",
+    "guided": "From 782 to 790 +8, to 800 +10, to 1000 +200 → 218.",
+    "independent": "1,000 − 459 → 541.",
+    "generator": "0–1000; include round numbers; skip zero jumps."
+  },
+  {
+    "id": "A22",
+    "title": "Meaning of multiplication",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A01",
+      "F01"
+    ],
+    "objective": "Meaning of multiplication — demonstrate the concept or technique independently.",
+    "explanation": "Multiplication counts equal-sized groups. The product is the total of repeated addition.",
+    "worked": "3 groups of 4 = 4+4+4 = 12.",
+    "guided": "Four groups of 3: 3+3+3+3 → 12.",
+    "independent": "Five groups of 2 → 10.",
+    "generator": "Group count and size 0–5; arrays; distinguish 3+4 from 3×4."
+  },
+  {
+    "id": "A23",
+    "title": "Commutativity, zero and one",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A22",
+      "F15"
+    ],
+    "objective": "Commutativity, zero and one — demonstrate the concept or technique independently.",
+    "explanation": "Swapping factor order preserves a product; multiplying by zero gives zero; multiplying by one preserves the number.",
+    "worked": "4×3=3×4=12; 9×0=0; 9×1=9.",
+    "guided": "7×1: one group of seven → 7.",
+    "independent": "12×0 → 0.",
+    "generator": "Factors 0–12 with 0/1 or swapped pairs. Do not generalize commutativity to division."
+  },
+  {
+    "id": "A24",
+    "title": "Multiplication by two",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A22",
+      "F18"
+    ],
+    "objective": "Multiplication by two — demonstrate the concept or technique independently.",
+    "explanation": "Two equal groups make a double.",
+    "worked": "8×2 = 8+8 = 16.",
+    "guided": "9×2: double 9 → 18.",
+    "independent": "12×2 → 24.",
+    "generator": "Factor 0–12; use doubles, no time before recall."
+  },
+  {
+    "id": "A25",
+    "title": "Multiplication by five",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A22",
+      "F14"
+    ],
+    "objective": "Multiplication by five — demonstrate the concept or technique independently.",
+    "explanation": "Count by fives. For even factors, half the factor and multiply by ten.",
+    "worked": "8×5 = 4×10 = 40.",
+    "guided": "7×5: 6×5+5 = 35.",
+    "independent": "9×5 → 45.",
+    "generator": "Factor 0–12; introduce even then odd. No decimal prerequisite."
+  },
+  {
+    "id": "A26",
+    "title": "Multiplication by ten and powers of ten",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A22",
+      "F09"
+    ],
+    "objective": "Multiplication by ten and powers of ten — demonstrate the concept or technique independently.",
+    "explanation": "Multiplying a whole number by ten shifts each digit one place left, adding a zero placeholder.",
+    "worked": "47×10 = 470; 47×100 = 4,700.",
+    "guided": "36×100: shift two places → 3,600.",
+    "independent": "8×1,000 → 8,000.",
+    "generator": "Whole numbers up to 999, multiplier 10/100/1000. Do not teach append-zero for decimals."
+  },
+  {
+    "id": "A27",
+    "title": "Multiplication by three",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A24",
+      "A01"
+    ],
+    "objective": "Multiplication by three — demonstrate the concept or technique independently.",
+    "explanation": "Double a number and add one more copy.",
+    "worked": "7×3 = 14+7 = 21.",
+    "guided": "8×3: 16+8 → 24.",
+    "independent": "6×3 → 18.",
+    "generator": "Factors 0–12; use repeated addition/double."
+  },
+  {
+    "id": "A28",
+    "title": "Multiplication by four",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A24"
+    ],
+    "objective": "Multiplication by four — demonstrate the concept or technique independently.",
+    "explanation": "Double twice, because four is two times two.",
+    "worked": "9×4 = 18×2 = 36.",
+    "guided": "7×4: 14 then 28 → 28.",
+    "independent": "12×4 → 48.",
+    "generator": "Factors 0–12; check both doubles."
+  },
+  {
+    "id": "A29",
+    "title": "Multiplication by six",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A27",
+      "A24"
+    ],
+    "objective": "Multiplication by six — demonstrate the concept or technique independently.",
+    "explanation": "Multiply by three, then double, or add one group to a five-times fact.",
+    "worked": "7×6 = 21×2 = 42.",
+    "guided": "8×6: 8×3=24, double → 48.",
+    "independent": "9×6 → 54.",
+    "generator": "Factors 0–12; distinguish ×3 from ×6."
+  },
+  {
+    "id": "A30",
+    "title": "Multiplication by seven",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A28",
+      "A27",
+      "A08"
+    ],
+    "objective": "Multiplication by seven — demonstrate the concept or technique independently.",
+    "explanation": "Split seven into four and three, or five and two; recall after understanding.",
+    "worked": "8×7 = 32+24 = 56.",
+    "guided": "6×7: 24+18 → 42.",
+    "independent": "9×7 → 63.",
+    "generator": "Factors 0–12; allow recalled correct answer; remediation decomposes."
+  },
+  {
+    "id": "A31",
+    "title": "Multiplication by eight",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A28",
+      "A24"
+    ],
+    "objective": "Multiplication by eight — demonstrate the concept or technique independently.",
+    "explanation": "Double three times, or double a four-times fact.",
+    "worked": "7×8 = 14→28→56.",
+    "guided": "9×8: 9×4=36, double → 72.",
+    "independent": "6×8 → 48.",
+    "generator": "Factors 0–12; require final result not intermediates."
+  },
+  {
+    "id": "A32",
+    "title": "Multiplication by nine",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A26",
+      "A12",
+      "A17"
+    ],
+    "objective": "Multiplication by nine — demonstrate the concept or technique independently.",
+    "explanation": "Ten groups minus one group equals nine groups.",
+    "worked": "7×9 = 70−7 = 63.",
+    "guided": "8×9: 80−8 → 72.",
+    "independent": "12×9 → 108.",
+    "generator": "Factors 0–12; subtract original factor not nine."
+  },
+  {
+    "id": "A33",
+    "title": "Multiplication by eleven",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A26",
+      "A08"
+    ],
+    "objective": "Multiplication by eleven — demonstrate the concept or technique independently.",
+    "explanation": "Eleven groups are ten groups plus one group.",
+    "worked": "8×11 = 80+8 = 88.",
+    "guided": "12×11: 120+12 → 132.",
+    "independent": "9×11 → 99.",
+    "generator": "Factors 0–12, then separate advanced ×11 skill. Do not simply repeat digits for n≥10."
+  },
+  {
+    "id": "A34",
+    "title": "Multiplication by twelve",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A26",
+      "A24",
+      "A08"
+    ],
+    "objective": "Multiplication by twelve — demonstrate the concept or technique independently.",
+    "explanation": "Twelve groups are ten groups plus two groups.",
+    "worked": "7×12 = 70+14 = 84.",
+    "guided": "8×12: 80+16 → 96.",
+    "independent": "11×12 → 132.",
+    "generator": "Factors 0–12; feedback decomposes into ×10 and ×2."
+  },
+  {
+    "id": "A35",
+    "title": "Multiplication fact fluency",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "A28",
+      "A29",
+      "A30",
+      "A31",
+      "A32",
+      "A33",
+      "A34"
+    ],
+    "objective": "Multiplication fact fluency — demonstrate the concept or technique independently.",
+    "explanation": "Recall familiar products or use a known decomposition when recall fails. Check by reversing factor order.",
+    "worked": "6×8 = 8×6 = 48.",
+    "guided": "7×9: use 70−7 if recall fails → 63.",
+    "independent": "12×7 → 84.",
+    "generator": "Sample ordered and unordered pairs 0–12; balance facts so easy 0/1 do not dominate; benchmark only after fluency."
+  },
+  {
+    "id": "A36",
+    "title": "Distributive multiplication",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A35",
+      "F10",
+      "A09"
+    ],
+    "objective": "Distributive multiplication — demonstrate the concept or technique independently.",
+    "explanation": "A product of a sum equals the sum of the partial products; equal groups can be split by place value.",
+    "worked": "47×8 = 40×8 + 7×8 = 320+56 = 376.",
+    "guided": "53×6: 300+18 → 318.",
+    "independent": "24×7 → 168.",
+    "generator": "Two-digit×digit, start tens and ones with easy facts. Teach why both parts are multiplied."
+  },
+  {
+    "id": "A37",
+    "title": "Two-digit by one-digit compensation",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A36",
+      "A10"
+    ],
+    "objective": "Two-digit by one-digit compensation — demonstrate the concept or technique independently.",
+    "explanation": "When a number is close to a round number, multiply the round value and correct by the offset times the factor.",
+    "worked": "49×7 = 50×7−7 = 343.",
+    "guided": "98×6: 600−12 → 588.",
+    "independent": "39×8 → 312.",
+    "generator": "Factor 2–9, other factor 1–3 away from a multiple of ten/hundred; correct offset scaling."
+  },
+  {
+    "id": "A38",
+    "title": "Multiply two-digit multiples of ten",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A36",
+      "A26"
+    ],
+    "objective": "Multiply two-digit multiples of ten — demonstrate the concept or technique independently.",
+    "explanation": "Factor out ten from each round factor; multiply remaining numbers and restore scale.",
+    "worked": "30×40 = 3×4×100 = 1,200.",
+    "guided": "60×20: 6×2×100 → 1,200.",
+    "independent": "70×50 → 3,500.",
+    "generator": "10–90 multiples of ten, then one round factor; count both tens factors."
+  },
+  {
+    "id": "A39",
+    "title": "Two-digit by two-digit multiplication",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A36",
+      "A38",
+      "A09"
+    ],
+    "objective": "Two-digit by two-digit multiplication — demonstrate the concept or technique independently.",
+    "explanation": "Break one factor into tens and ones, find two partial products, then add.",
+    "worked": "34×27 = 34×20 + 34×7 = 680+238 = 918.",
+    "guided": "23×14: 230+92 → 322.",
+    "independent": "32×21 → 672.",
+    "generator": "Start second factor 11–15 and small first factor, progress to 10–99; cap mental burden; do not omit cross terms."
+  },
+  {
+    "id": "A40",
+    "title": "Three-digit by one-digit multiplication",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A36",
+      "A09",
+      "F09"
+    ],
+    "objective": "Three-digit by one-digit multiplication — demonstrate the concept or technique independently.",
+    "explanation": "Split the three-digit factor into hundreds, tens and ones, add partial products from left to right.",
+    "worked": "837×6 = 4,800+180+42 = 5,022.",
+    "guided": "213×4: 800+40+12 → 852.",
+    "independent": "314×3 → 942.",
+    "generator": "100–999 × 2–9; stage by zeros/carry complexity. Store one running total."
+  },
+  {
+    "id": "A41",
+    "title": "Three-digit by two-digit multiplication",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A39",
+      "A40"
+    ],
+    "objective": "Three-digit by two-digit multiplication — demonstrate the concept or technique independently.",
+    "explanation": "Break the two-digit factor into convenient chunks, and use already mastered three-digit products.",
+    "worked": "372×12 = 3,720+744 = 4,464.",
+    "guided": "126×21: 2,520+126 → 2,646.",
+    "independent": "213×11 → 2,343.",
+    "generator": "Initially second factor 11,12,20,21; later 13–29 and round-friendly products. Untimed before speed; avoid arbitrary high-load ranges."
+  },
+  {
+    "id": "A42",
+    "title": "Multiply by eleven with carrying",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A36",
+      "A33"
+    ],
+    "objective": "Multiply by eleven with carrying — demonstrate the concept or technique independently.",
+    "explanation": "Multiply by ten and add the original. For two digits, the middle digit is their sum if below ten; carry if needed.",
+    "worked": "78×11 = 780+78 = 858; digit sum 15 carries one.",
+    "guided": "56×11: 560+56 → 616.",
+    "independent": "43×11 → 473.",
+    "generator": "10–99, both digit-sum bands; use distributive explanation as canonical."
+  },
+  {
+    "id": "A43",
+    "title": "Multiply by 99",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A38",
+      "A32"
+    ],
+    "objective": "Multiply by 99 — demonstrate the concept or technique independently.",
+    "explanation": "A factor of 99 is 100−1. Multiply by 100 and subtract one copy.",
+    "worked": "47×99 = 4,700−47 = 4,653.",
+    "guided": "36×99: 3,600−36 → 3,564.",
+    "independent": "82×99 → 8,118.",
+    "generator": "n 1–99 initially; use subtraction compensation; do not subtract 99."
+  },
+  {
+    "id": "A44",
+    "title": "Meaning of division",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A22",
+      "A35"
+    ],
+    "objective": "Meaning of division — demonstrate the concept or technique independently.",
+    "explanation": "Division asks either how many equal groups fit or how many items are in each group.",
+    "worked": "12 ÷ 3 = 4 because 3×4=12.",
+    "guided": "Share 20 equally among 5 groups → 4 each.",
+    "independent": "18 ÷ 6 → 3.",
+    "generator": "Construct dividend from divisor×quotient; show both interpretations. Divisor never zero."
+  },
+  {
+    "id": "A45",
+    "title": "Division by one and zero rules",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A44",
+      "A23"
+    ],
+    "objective": "Division by one and zero rules — demonstrate the concept or technique independently.",
+    "explanation": "Dividing by one preserves the number. Zero divided by a nonzero number is zero; division by zero is undefined.",
+    "worked": "9÷1=9, 0÷5=0; no unique quotient for 0÷0.",
+    "guided": "0÷7: 7×0=0 → 0.",
+    "independent": "Is 12÷0 defined? → no.",
+    "generator": "Conceptual mixed prompts; allow undefined choice; never silently compute zero division."
+  },
+  {
+    "id": "A46",
+    "title": "Exact division facts",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A44",
+      "A35"
+    ],
+    "objective": "Exact division facts — demonstrate the concept or technique independently.",
+    "explanation": "Recall multiplication facts backwards: find the missing factor.",
+    "worked": "56÷7 = 8 because 7×8=56.",
+    "guided": "72÷9: 9×8=72 → 8.",
+    "independent": "132÷11 → 12.",
+    "generator": "Divisor 1–12, quotient 0–12; avoid concentrating only easy facts."
+  },
+  {
+    "id": "A47",
+    "title": "Division by tens and hundreds",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A46",
+      "A13"
+    ],
+    "objective": "Division by tens and hundreds — demonstrate the concept or technique independently.",
+    "explanation": "For exact whole-number division, remove matching scale factors.",
+    "worked": "840÷10=84; 1,200÷100=12.",
+    "guided": "3,600÷100: 36 hundreds → 36.",
+    "independent": "750÷10 → 75.",
+    "generator": "Construct n=10^k×q; k=1–3, q≤999. Nonexact cases taught later."
+  },
+  {
+    "id": "A48",
+    "title": "Divide by decomposition",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A46",
+      "A36"
+    ],
+    "objective": "Divide by decomposition — demonstrate the concept or technique independently.",
+    "explanation": "Split a dividend into convenient multiples of the divisor; divide each and add.",
+    "worked": "96÷6 = 60÷6 + 36÷6 = 10+6=16.",
+    "guided": "84÷4: 80÷4+4÷4 → 21.",
+    "independent": "156÷12 → 13.",
+    "generator": "Construct quotient as sum of tens/ones, multiply by divisor 2–12. Do not divide only one part."
+  },
+  {
+    "id": "A49",
+    "title": "Quotient and remainder",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A48",
+      "A17"
+    ],
+    "objective": "Quotient and remainder — demonstrate the concept or technique independently.",
+    "explanation": "A whole-number quotient counts complete groups; the remainder is what is left, smaller than the positive divisor.",
+    "worked": "29÷6: 6×4=24, remainder 5.",
+    "guided": "37÷8: 8×4=32, remainder 5 → (4,5).",
+    "independent": "47÷9 → quotient 5, remainder 2.",
+    "generator": "n=dq+r, d 2–12, q 1–20, 0≤r<d. Use labeled two-field answers."
+  },
+  {
+    "id": "A50",
+    "title": "Division by two, four and eight",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A48",
+      "A24",
+      "A28",
+      "A31"
+    ],
+    "objective": "Division by two, four and eight — demonstrate the concept or technique independently.",
+    "explanation": "Halve repeatedly: twice for four, three times for eight.",
+    "worked": "144÷8 = 72÷4 = 36÷2 = 18.",
+    "guided": "92÷4: halve to 46, then 23 → 23.",
+    "independent": "168÷8 → 21.",
+    "generator": "Construct multiples of 2/4/8; quotient ≤100; explicitly count halving steps."
+  },
+  {
+    "id": "A51",
+    "title": "Multiply by 50 and 25",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A47",
+      "A50",
+      "A26"
+    ],
+    "objective": "Multiply by 50 and 25 — demonstrate the concept or technique independently.",
+    "explanation": "50=100÷2 and 25=100÷4. Multiply by 100 then halve once/twice, or divide first when exact.",
+    "worked": "48×25 = (48÷4)×100 = 1,200.",
+    "guided": "68×50: 34×100 → 3,400.",
+    "independent": "64×25 → 1,600.",
+    "generator": "Begin multiples of 4 for ×25 and even n for ×50; then odd/nonmultiple n via exact integer intermediate 100n. Explain two halves for ×25."
+  },
+  {
+    "id": "A52",
+    "title": "Division by five and twenty-five",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A47",
+      "A48"
+    ],
+    "objective": "Division by five and twenty-five — demonstrate the concept or technique independently.",
+    "explanation": "Since 5×2=10 and 25×4=100, scale dividend and divisor together.",
+    "worked": "85÷5 = 170÷10 = 17.",
+    "guided": "175÷25: 700÷100 → 7.",
+    "independent": "225÷25 → 9.",
+    "generator": "Exact integer dividends, q≤100; scale numerator and denominator both."
+  },
+  {
+    "id": "A53",
+    "title": "Doubling and halving in products",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A51",
+      "A50",
+      "A39"
+    ],
+    "objective": "Doubling and halving in products — demonstrate the concept or technique independently.",
+    "explanation": "Doubling one factor and halving the other preserves the product. Use this when one factor is even and the other becomes easier.",
+    "worked": "16×35 = 8×70 = 560.",
+    "guided": "24×15: 12×30 → 360.",
+    "independent": "32×25 → 800.",
+    "generator": "Even factor 2–100 and suitable other factor; require a complexity reduction. Do not halve both factors."
+  },
+  {
+    "id": "A54",
+    "title": "Exact two-digit divisor",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A49",
+      "A39"
+    ],
+    "objective": "Exact two-digit divisor — demonstrate the concept or technique independently.",
+    "explanation": "Build the quotient from manageable multiples of the divisor; use inverse multiplication to check.",
+    "worked": "936÷24 = (720+216)÷24 = 30+9 = 39.",
+    "guided": "168÷14: 140+28 → 12.",
+    "independent": "264÷22 → 12.",
+    "generator": "Generate d 11–30, q 2–40; start friendly decompositions. Avoid random nonexact quotients."
+  },
+  {
+    "id": "A55",
+    "title": "Negative numbers",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "F05",
+      "A12"
+    ],
+    "objective": "Negative numbers — demonstrate the concept or technique independently.",
+    "explanation": "Numbers below zero are negative; the minus sign on a number denotes its opposite. A number line extends left of zero.",
+    "worked": "−3 is three units left of zero; −3 < −1.",
+    "guided": "Which is larger, −2 or −5? Closer to zero → −2.",
+    "independent": "Opposite of −7 → 7.",
+    "generator": "Use −20…20 and comparison/opposites; explain magnitude differs from value."
+  },
+  {
+    "id": "A56",
+    "title": "Adding signed numbers",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A55",
+      "A01",
+      "A12"
+    ],
+    "objective": "Adding signed numbers — demonstrate the concept or technique independently.",
+    "explanation": "Same signs: add magnitudes and keep sign. Opposite signs: find magnitude difference and use sign of larger magnitude.",
+    "worked": "−8+3=−5; −8+(−3)=−11.",
+    "guided": "7+(−12): 12−7=5, negative → −5.",
+    "independent": "−9+14 → 5.",
+    "generator": "Integers −50…50, include cancellation; number line remediation."
+  },
+  {
+    "id": "A57",
+    "title": "Subtracting signed numbers",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A56"
+    ],
+    "objective": "Subtracting signed numbers — demonstrate the concept or technique independently.",
+    "explanation": "Subtracting a number is adding its opposite.",
+    "worked": "−4−(−7)=−4+7=3.",
+    "guided": "5−(−8): add 8 → 13.",
+    "independent": "−3−9 → −12.",
+    "generator": "Mixed signs −30…30, use parentheses for negative subtrahend. Distinguish unary minus and subtraction."
+  },
+  {
+    "id": "A58",
+    "title": "Multiplying signed numbers",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A55",
+      "A35"
+    ],
+    "objective": "Multiplying signed numbers — demonstrate the concept or technique independently.",
+    "explanation": "A negative times a positive is negative; two negatives give a positive to preserve the distributive pattern.",
+    "worked": "−4×3=−12; −4×(−3)=12.",
+    "guided": "−7×(−5): 7×5=35 and two negative signs → 35.",
+    "independent": "−8×6 → −48.",
+    "generator": "Magnitude 0–12, all sign combinations; show pattern −4×2, −4×1, −4×0, −4×(−1)."
+  },
+  {
+    "id": "A59",
+    "title": "Dividing signed numbers",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A58",
+      "A46"
+    ],
+    "objective": "Dividing signed numbers — demonstrate the concept or technique independently.",
+    "explanation": "Division reverses multiplication, so equal signs give positive and opposite signs negative (except zero quotient).",
+    "worked": "−48÷6=−8 because 6×(−8)=−48.",
+    "guided": "−63÷(−9): magnitudes 63÷9=7 → 7.",
+    "independent": "45÷(−5) → −9.",
+    "generator": "Construct nonzero divisor and signed quotient; no negative-zero distinction."
+  },
+  {
+    "id": "A60",
+    "title": "Order of operations",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "F25",
+      "A35",
+      "A46",
+      "A17"
+    ],
+    "objective": "Order of operations — demonstrate the concept or technique independently.",
+    "explanation": "Evaluate parentheses, then multiplication/division left to right, then addition/subtraction left to right.",
+    "worked": "17×6−48÷4 = 102−12=90.",
+    "guided": "12+18÷3×2: 6×2=12, then +12 → 24.",
+    "independent": "20−8+3 → 15.",
+    "generator": "3–4 operands, exact divisions; include same-precedence traps; no exponent until P01."
+  },
+  {
+    "id": "A61",
+    "title": "Nested mixed arithmetic",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A60",
+      "A57",
+      "A59"
+    ],
+    "objective": "Nested mixed arithmetic — demonstrate the concept or technique independently.",
+    "explanation": "Evaluate the innermost group first; substitute its value and apply precedence.",
+    "worked": "6×(9−(2+3)) = 6×4 = 24.",
+    "guided": "(12−18)÷3+5: −6÷3+5 → 3.",
+    "independent": "8−(3×(5−2)) → −1.",
+    "generator": "Depth ≤2, small integer intermediates, exact division; grade full expression, never ambiguous typography."
+  },
+  {
+    "id": "A62",
+    "title": "Arithmetic transfer assessment",
+    "version": 1,
+    "worldId": "A",
+    "prerequisites": [
+      "A11",
+      "A39",
+      "A54",
+      "A60"
+    ],
+    "objective": "Arithmetic transfer assessment — demonstrate the concept or technique independently.",
+    "explanation": "Choose a method based on structure: complements for sums, near-base or factor changes for products, inverse for division. Check reasonableness.",
+    "worked": "19×21 = 19×20+19=399; close to 400.",
+    "guided": "Choose an efficient method for 49×12: 50×12−12 → 588.",
+    "independent": "144÷12+19 → 31.",
+    "generator": "Mix only learned generators with fixed distribution and difficulty; no method hints during assessment, record accuracy by source skill. Benchmark score separate from mastery."
+  },
+  {
+    "id": "R01",
+    "title": "Meaning of fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "A44",
+      "F15"
+    ],
+    "objective": "Meaning of fractions — demonstrate the concept or technique independently.",
+    "explanation": "A fraction a/b counts a equal parts when a whole is split into b equal parts; b cannot be zero.",
+    "worked": "3/4 means three of four equal pieces.",
+    "guided": "Show two shaded slices of a six-slice whole → 2/6.",
+    "independent": "Four of five equal parts → 4/5.",
+    "generator": "Draw equal partitions with 2–12 parts; ask representation, not simplification unless requested."
+  },
+  {
+    "id": "R02",
+    "title": "Fractions on a number line",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R01",
+      "F05"
+    ],
+    "objective": "Fractions on a number line — demonstrate the concept or technique independently.",
+    "explanation": "Divide the interval from zero to one into equal steps. Fractions can exceed one.",
+    "worked": "Three of four steps from zero is 3/4.",
+    "guided": "Five half-steps from zero → 5/2.",
+    "independent": "Two thirds lies between which integers? → 0 and 1.",
+    "generator": "Use labeled rational ticks, denominator 2–8; grade exact rational positions."
+  },
+  {
+    "id": "R03",
+    "title": "Equivalent fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R01",
+      "A46"
+    ],
+    "objective": "Equivalent fractions — demonstrate the concept or technique independently.",
+    "explanation": "Multiplying or dividing numerator and denominator by the same nonzero factor preserves the value.",
+    "worked": "1/2 = 3/6 by multiplying both by 3.",
+    "guided": "Complete 2/3 = ?/12: ×4 → 8.",
+    "independent": "3/5 = ?/20 → 12.",
+    "generator": "Construct equivalent pairs from small factors; reject changing only numerator."
+  },
+  {
+    "id": "R04",
+    "title": "Simplifying fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R03",
+      "A46"
+    ],
+    "objective": "Simplifying fractions — demonstrate the concept or technique independently.",
+    "explanation": "Divide numerator and denominator by a common factor until they share none greater than one.",
+    "worked": "18/24 → 9/12 → 3/4.",
+    "guided": "Simplify 12/20: divide both by 4 → 3/5.",
+    "independent": "15/25 in simplest form → 3/5.",
+    "generator": "Generate reduced fraction then scale by 2–12; require reduced form explicitly; normalize signs."
+  },
+  {
+    "id": "R05",
+    "title": "Mixed and improper fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R02",
+      "A49"
+    ],
+    "objective": "Mixed and improper fractions — demonstrate the concept or technique independently.",
+    "explanation": "A numerator at least as large as its denominator contains whole groups plus a remainder.",
+    "worked": "11/4 = 2 3/4.",
+    "guided": "17/5: 3 groups of 5 and 2 left → 3 2/5.",
+    "independent": "2 1/3 as an improper fraction → 7/3.",
+    "generator": "Denominators 2–12, quotient 1–9; specify output form; explain whole × denominator + remainder."
+  },
+  {
+    "id": "R06",
+    "title": "Comparing fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R03",
+      "R02"
+    ],
+    "objective": "Comparing fractions — demonstrate the concept or technique independently.",
+    "explanation": "For equal denominators compare numerators; for equal positive numerators the smaller denominator gives larger parts. Otherwise use equivalent fractions or benchmarks.",
+    "worked": "3/4 > 5/8 because 3/4=6/8.",
+    "guided": "Compare 5/6 and 2/3: 2/3=4/6 → 5/6 larger.",
+    "independent": "Larger of 4/7 and 4/9 → 4/7.",
+    "generator": "Positive fractions, shared or related denominators first; require comparison only."
+  },
+  {
+    "id": "R07",
+    "title": "Adding and subtracting like fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R01",
+      "A01"
+    ],
+    "objective": "Adding and subtracting like fractions — demonstrate the concept or technique independently.",
+    "explanation": "When pieces have the same size, add or subtract their counts; the denominator stays the same.",
+    "worked": "2/7+3/7=5/7.",
+    "guided": "5/8−2/8 → 3/8.",
+    "independent": "1/9+4/9 → 5/9.",
+    "generator": "Same denominators 2–12; nonnegative differences initially. Do not add denominators."
+  },
+  {
+    "id": "R08",
+    "title": "Adding unlike fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R03",
+      "R07"
+    ],
+    "objective": "Adding unlike fractions — demonstrate the concept or technique independently.",
+    "explanation": "Rename both fractions using a common denominator so pieces match.",
+    "worked": "1/3+1/4=4/12+3/12=7/12.",
+    "guided": "1/2+1/6: 3/6+1/6 → 2/3.",
+    "independent": "3/7+2/5 → 29/35.",
+    "generator": "Related/small coprime denominators; common denominator ≤60 initially; grade exact equivalents."
+  },
+  {
+    "id": "R09",
+    "title": "Subtracting unlike fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R08",
+      "A56"
+    ],
+    "objective": "Subtracting unlike fractions — demonstrate the concept or technique independently.",
+    "explanation": "Use equivalent fractions with a shared denominator, then subtract the numerators.",
+    "worked": "3/4−1/6=9/12−2/12=7/12.",
+    "guided": "5/6−1/3: 5/6−2/6 → 1/2.",
+    "independent": "7/8−1/4 → 5/8.",
+    "generator": "Common denominator ≤60; later include negative results; do not subtract denominators."
+  },
+  {
+    "id": "R10",
+    "title": "Multiplying fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R01",
+      "A35",
+      "R04"
+    ],
+    "objective": "Multiplying fractions — demonstrate the concept or technique independently.",
+    "explanation": "A fraction of a fraction is found by multiplying numerators and denominators; cancel shared factors first.",
+    "worked": "2/3×3/5=6/15=2/5.",
+    "guided": "3/4×8/9: cancel 3 with 9 and 8 with 4 → 2/3.",
+    "independent": "5/6×3/10 → 1/4.",
+    "generator": "Small factors, include cancelable cases; show area model; grade rational."
+  },
+  {
+    "id": "R11",
+    "title": "Dividing fractions",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R10",
+      "A44"
+    ],
+    "objective": "Dividing fractions — demonstrate the concept or technique independently.",
+    "explanation": "Dividing asks how many divisor-sized portions fit. Multiply by the divisor's reciprocal to undo its scaling.",
+    "worked": "3/4÷1/2=3/4×2=3/2.",
+    "guided": "2/3÷4/5: ×5/4 → 5/6.",
+    "independent": "5/8÷5/4 → 1/2.",
+    "generator": "Nonzero divisors, small denominators; flip only divisor; teach why product with reciprocal is one."
+  },
+  {
+    "id": "R12",
+    "title": "Mixed-number arithmetic",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R05",
+      "R08",
+      "R10",
+      "R11"
+    ],
+    "objective": "Mixed-number arithmetic — demonstrate the concept or technique independently.",
+    "explanation": "Convert mixed numbers into improper fractions before applying fraction rules, or separate whole and fraction parts for easy sums.",
+    "worked": "1 1/2+2 1/4=3+3/4=3 3/4.",
+    "guided": "1 1/2×2/3: 3/2×2/3 → 1.",
+    "independent": "2 1/3−1 2/3 → 2/3.",
+    "generator": "Small mixed values, no lengthy arithmetic; output form explicit."
+  },
+  {
+    "id": "R13",
+    "title": "Decimal place value",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "F09",
+      "R01"
+    ],
+    "objective": "Decimal place value — demonstrate the concept or technique independently.",
+    "explanation": "Digits after the decimal represent tenths, hundredths and thousandths, each a tenth of the place to its left.",
+    "worked": "3.75=3+7/10+5/100.",
+    "guided": "What is the value of 4 in 2.046? → 4/100=0.04.",
+    "independent": "0.6 as a fraction → 3/5.",
+    "generator": "Up to three decimal places, include zeros; accept exact values unless form specified."
+  },
+  {
+    "id": "R14",
+    "title": "Comparing and rounding decimals",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R13",
+      "R06"
+    ],
+    "objective": "Comparing and rounding decimals — demonstrate the concept or technique independently.",
+    "explanation": "Pad decimals with trailing zeroes to compare equal places. For rounding, use the next digit and the stated place.",
+    "worked": "0.7=0.70>0.65.",
+    "guided": "Round 3.746 to hundredths: next digit 6 → 3.75.",
+    "independent": "Larger of 0.09 and 0.1 → 0.1.",
+    "generator": "Nonnegative terminating decimals, stated rounding place; do not compare number of digits."
+  },
+  {
+    "id": "R15",
+    "title": "Adding and subtracting decimals",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R13",
+      "A08",
+      "A17"
+    ],
+    "objective": "Adding and subtracting decimals — demonstrate the concept or technique independently.",
+    "explanation": "Combine matching place values; express in a common unit such as hundredths.",
+    "worked": "3.75+1.6=375 hundredths+160 hundredths=5.35.",
+    "guided": "6.2−1.45: 620−145=475 hundredths → 4.75.",
+    "independent": "2.05+0.8 → 2.85.",
+    "generator": "≤2 decimal places initially; bound scaled integers; avoid floating point grading."
+  },
+  {
+    "id": "R16",
+    "title": "Scaling decimals by powers of ten",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R13",
+      "A26",
+      "A47"
+    ],
+    "objective": "Scaling decimals by powers of ten — demonstrate the concept or technique independently.",
+    "explanation": "Multiplication by ten increases each digit's place value tenfold; division reverses it.",
+    "worked": "3.75×100=375.",
+    "guided": "42.5÷10 → 4.25.",
+    "independent": "0.036×1,000 → 36.",
+    "generator": "Exact decimals up to 3 places, powers 10^±1…3; no append-zero shortcut."
+  },
+  {
+    "id": "R17",
+    "title": "Multiplying decimals",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R16",
+      "A39"
+    ],
+    "objective": "Multiplying decimals — demonstrate the concept or technique independently.",
+    "explanation": "Treat factors as integers temporarily and restore the total decimal scale.",
+    "worked": "3.75×1.6 = 375×16/1000 = 6.",
+    "guided": "1.2×0.4: 12×4/100 → 0.48.",
+    "independent": "0.35×0.2 → 0.07.",
+    "generator": "Scaled integer products with friendly values; check magnitude; count decimal places in both factors."
+  },
+  {
+    "id": "R18",
+    "title": "Dividing decimals",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R16",
+      "A48",
+      "R11"
+    ],
+    "objective": "Dividing decimals — demonstrate the concept or technique independently.",
+    "explanation": "Scale numerator and divisor by the same power of ten; then divide.",
+    "worked": "4.8÷0.6 = 48÷6 = 8.",
+    "guided": "1.5÷0.25: 150÷25 → 6.",
+    "independent": "3.6÷0.4 → 9.",
+    "generator": "Construct terminating exact quotients with bounded scaled values; never divisor zero."
+  },
+  {
+    "id": "R19",
+    "title": "Fraction-decimal conversion",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R03",
+      "R13",
+      "R18"
+    ],
+    "objective": "Fraction-decimal conversion — demonstrate the concept or technique independently.",
+    "explanation": "Divide numerator by denominator or rewrite denominator as a power of ten. Only reduced denominators with factors 2 and/or 5 terminate.",
+    "worked": "3/8 = 375/1000 = 0.375.",
+    "guided": "7/16 = 0.4375 using half of 7/8=0.875.",
+    "independent": "5/8 as decimal → 0.625.",
+    "generator": "Teach halves, quarters, eighths, fifths, tenths, sixteenths; recurring fractions stay rational or explicitly approximate."
+  },
+  {
+    "id": "R20",
+    "title": "Meaning of percentage",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R13",
+      "R03"
+    ],
+    "objective": "Meaning of percentage — demonstrate the concept or technique independently.",
+    "explanation": "Percent means per hundred. 1% equals 1/100 or 0.01.",
+    "worked": "25% = 25/100 = 1/4.",
+    "guided": "Convert 0.4 to percent by ×100 → 40%.",
+    "independent": "75% as simplified fraction → 3/4.",
+    "generator": "Choose exact terminating values, clearly specify form; distinguish 0.4% and 40%."
+  },
+  {
+    "id": "R21",
+    "title": "Common percentages",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R20",
+      "A50",
+      "R16"
+    ],
+    "objective": "Common percentages — demonstrate the concept or technique independently.",
+    "explanation": "Use fractions and powers of ten: 50%=1/2, 25%=1/4, 10%=1/10, 5%=1/20, 12.5%=1/8.",
+    "worked": "12.5% of 640 = 640÷8=80.",
+    "guided": "5% of 360: 10%=36, half → 18.",
+    "independent": "25% of 84 → 21.",
+    "generator": "Choose base divisible by denominator initially, later exact decimals; never apply percent as a whole multiplier."
+  },
+  {
+    "id": "R22",
+    "title": "Percentage decomposition",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R21",
+      "R15"
+    ],
+    "objective": "Percentage decomposition — demonstrate the concept or technique independently.",
+    "explanation": "Split an awkward percentage into easy pieces, compute each portion and add.",
+    "worked": "17% of 240 = 24+12+4.8=40.8.",
+    "guided": "15% of 80: 8+4 → 12.",
+    "independent": "35% of 60 → 21.",
+    "generator": "Percentages 1–99, convenient base and exact decimals; hint useful splits."
+  },
+  {
+    "id": "R23",
+    "title": "Reverse percentages",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R20",
+      "R18"
+    ],
+    "objective": "Reverse percentages — demonstrate the concept or technique independently.",
+    "explanation": "If part = rate × whole, recover whole by dividing by rate.",
+    "worked": "42 is 15% of 280: 42÷0.15=280.",
+    "guided": "18 is 25% of what? ×4 → 72.",
+    "independent": "30 is 12.5% of what? → 240.",
+    "generator": "Generate whole then rate and exact part; rate positive; clarify base."
+  },
+  {
+    "id": "R24",
+    "title": "Percentage change",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R22",
+      "R23"
+    ],
+    "objective": "Percentage change — demonstrate the concept or technique independently.",
+    "explanation": "Change relative to original value is change/original. New value after a rate change is original×(1±rate).",
+    "worked": "80 to 100 is +20/80=25%.",
+    "guided": "Reduce 120 by 15%: 120−18 → 102.",
+    "independent": "50 to 40: percent decrease → 20%.",
+    "generator": "Positive original, friendly changes, state increase/decrease; denominator original not final."
+  },
+  {
+    "id": "R25",
+    "title": "Successive changes and percentage points",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R24",
+      "R17"
+    ],
+    "objective": "Successive changes and percentage points — demonstrate the concept or technique independently.",
+    "explanation": "Apply rates to the current base each time. Percentage points are absolute differences between rates.",
+    "worked": "100 rises 20% then falls 20%: 120−24=96.",
+    "guided": "Rate moves 10%→15%: +5 percentage points, +50% relative.",
+    "independent": "200 falls 10% then rises 10% → 198.",
+    "generator": "Two simple changes; distinguish percentage points versus relative change in prompt."
+  },
+  {
+    "id": "R26",
+    "title": "Ratios and scaling",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R04",
+      "R10"
+    ],
+    "objective": "Ratios and scaling — demonstrate the concept or technique independently.",
+    "explanation": "A ratio compares quantities in a fixed order. Multiply or divide both by the same positive factor to preserve the ratio.",
+    "worked": "12:18=2:3.",
+    "guided": "Scale 3:5 so first is 12: ×4 → 12:20.",
+    "independent": "Simplify 15:25 → 3:5.",
+    "generator": "Positive integer ratios; define order; require simplest form only when specified."
+  },
+  {
+    "id": "R27",
+    "title": "Proportional allocation",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R26",
+      "A48"
+    ],
+    "objective": "Proportional allocation — demonstrate the concept or technique independently.",
+    "explanation": "Add ratio parts, divide the total by that sum, then multiply each part by the unit share.",
+    "worked": "Split 240 in 3:5: 8 parts, 30 each → 90 and 150.",
+    "guided": "Split 84 in 2:5: 12 per part → 24,60.",
+    "independent": "Split 60 in 1:4 → 12,48.",
+    "generator": "Construct total as multiple of sum; labeled multi-field answers; do not divide by a single ratio number."
+  },
+  {
+    "id": "R28",
+    "title": "Unit rates and direct proportion",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R26",
+      "R18"
+    ],
+    "objective": "Unit rates and direct proportion — demonstrate the concept or technique independently.",
+    "explanation": "Find the amount per one unit, then multiply by the desired quantity when the rate stays constant.",
+    "worked": "6 items cost $18 → $3 each; 10 cost $30.",
+    "guided": "4 kg cost $10; 6 kg cost 6×2.5 → $15.",
+    "independent": "8 tickets cost $32; 3 cost → $12.",
+    "generator": "Friendly unit prices and quantities, explicit constant rate; label units."
+  },
+  {
+    "id": "R29",
+    "title": "Inverse proportion",
+    "version": 1,
+    "worldId": "R",
+    "prerequisites": [
+      "R28",
+      "A39"
+    ],
+    "objective": "Inverse proportion — demonstrate the concept or technique independently.",
+    "explanation": "For fixed total work and equal constant rates, more workers means less time; workers×time stays constant.",
+    "worked": "4 workers take 6 hours; 8 take 3.",
+    "guided": "3 identical taps fill in 12 min; 6 take → 6 min.",
+    "independent": "5 workers take 12 hours; 10 take → 6 hours.",
+    "generator": "State ideal equal rates/no interference; construct exact quotients; avoid assuming all real-world relationships are inverse."
+  },
+  {
+    "id": "P01",
+    "title": "Powers and exponent notation",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "A35",
+      "A60"
+    ],
+    "objective": "Powers and exponent notation — demonstrate the concept or technique independently.",
+    "explanation": "An integer positive exponent counts repeated factors, not repeated addition. Powers precede multiplication in an expression.",
+    "worked": "3⁴=3×3×3×3=81.",
+    "guided": "2⁵: double five times from 1 → 32.",
+    "independent": "4² → 16.",
+    "generator": "Small bases and positive exponents with bounded results; distinguish 3⁴ from 3×4."
+  },
+  {
+    "id": "P02",
+    "title": "Squares and cubes",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P01",
+      "A39"
+    ],
+    "objective": "Squares and cubes — demonstrate the concept or technique independently.",
+    "explanation": "A square multiplies a number by itself; a cube multiplies three copies.",
+    "worked": "12²=144; 4³=64.",
+    "guided": "15²=15×15=225.",
+    "independent": "7³ → 343.",
+    "generator": "Squares 0–25, cubes 0–10 initially; recall then methods; no arbitrary huge powers."
+  },
+  {
+    "id": "P03",
+    "title": "Powers of two and ten",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P01",
+      "A26",
+      "P04"
+    ],
+    "objective": "Powers of two and ten — demonstrate the concept or technique independently.",
+    "explanation": "Doubling increases a power of two by one exponent; powers of ten scale place value.",
+    "worked": "2⁸=256, 10⁴=10,000.",
+    "guided": "2¹⁰=2×512 → 1,024.",
+    "independent": "2¹² → 4,096.",
+    "generator": "2^0…16 and 10^0…6; zero exponent taught in P04."
+  },
+  {
+    "id": "P04",
+    "title": "Exponent laws",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P01",
+      "A46",
+      "R01"
+    ],
+    "objective": "Exponent laws — demonstrate the concept or technique independently.",
+    "explanation": "For the same nonzero base, multiplying powers adds exponents, dividing subtracts; a zero exponent gives one and negative exponents give reciprocals.",
+    "worked": "2⁵÷2³=2²=4; 2⁻²=1/4.",
+    "guided": "3²×3³=3⁵ → 243.",
+    "independent": "5⁰ → 1.",
+    "generator": "Use same nonzero base, small integer exponents; do not add exponents across sums."
+  },
+  {
+    "id": "P05",
+    "title": "Squaring near a base",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P02",
+      "A39",
+      "A09"
+    ],
+    "objective": "Squaring near a base — demonstrate the concept or technique independently.",
+    "explanation": "Expand (b+d)²=b²+2bd+d², using an easy base.",
+    "worked": "103²=10,000+600+9=10,609.",
+    "guided": "48²=2,500−200+4 → 2,304.",
+    "independent": "99² → 9,801.",
+    "generator": "Base 10/20/50/100, offset ±1…5, bounded; explain positive d² even below base."
+  },
+  {
+    "id": "P06",
+    "title": "Difference of squares",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P02",
+      "A39",
+      "A17"
+    ],
+    "objective": "Difference of squares — demonstrate the concept or technique independently.",
+    "explanation": "Symmetric factors (b−d)(b+d) equal b²−d² because the cross terms cancel.",
+    "worked": "48×52=50²−2²=2,496.",
+    "guided": "97×103=100²−3² → 9,991.",
+    "independent": "39×41 → 1,599.",
+    "generator": "Construct symmetric factors about an easy midpoint; limit d; do not subtract twice the offset."
+  },
+  {
+    "id": "P07",
+    "title": "Perfect square and cube roots",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P02",
+      "A46",
+      "P05"
+    ],
+    "objective": "Perfect square and cube roots — demonstrate the concept or technique independently.",
+    "explanation": "A principal square root is the nonnegative number whose square is the input; a cube root reverses cubing.",
+    "worked": "√144=12; ∛125=5.",
+    "guided": "√1849: 43²=(40+3)²=1849 → 43 (use P05 for larger roots).",
+    "independent": "√225 → 15.",
+    "generator": "Generate from known integer roots; start ≤25, larger after P05; negative cube roots only after signed powers."
+  },
+  {
+    "id": "P08",
+    "title": "Simplifying radicals",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P07",
+      "R10"
+    ],
+    "objective": "Simplifying radicals — demonstrate the concept or technique independently.",
+    "explanation": "Separate a perfect-square factor from a nonnegative radicand: √(a²b)=a√b for a≥0.",
+    "worked": "√72=√(36×2)=6√2.",
+    "guided": "√48=√(16×3) → 4√3.",
+    "independent": "√50 → 5√2.",
+    "generator": "Construct a²b with squarefree b≤15; exact restricted symbolic parser; no forced decimal."
+  },
+  {
+    "id": "P09",
+    "title": "Estimating roots",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P07",
+      "P02"
+    ],
+    "objective": "Estimating roots — demonstrate the concept or technique independently.",
+    "explanation": "Locate the input between adjacent perfect squares and infer a bound; refine only when requested.",
+    "worked": "√50 lies between 7 and 8 since 49<50<64.",
+    "guided": "√80 lies between 8²=64 and 9²=81 → 8 and 9.",
+    "independent": "Between consecutive integers for √30 → 5 and 6.",
+    "generator": "Generate nonsquare n from neighboring squares; labeled bounds; no arbitrary decimal tolerance."
+  },
+  {
+    "id": "P10",
+    "title": "Exact logarithms",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P04",
+      "P03"
+    ],
+    "objective": "Exact logarithms — demonstrate the concept or technique independently.",
+    "explanation": "A logarithm asks for the exponent: log_b(x)=y means b^y=x, where b>0, b≠1 and x>0.",
+    "worked": "log₂(128)=7 because 2⁷=128.",
+    "guided": "log₁₀(1000) → 3.",
+    "independent": "log₃(81) → 4.",
+    "generator": "Construct x=b^k for b=2,3,5,10 and small k; include reciprocals after P04. Avoid arbitrary exact logs."
+  },
+  {
+    "id": "P11",
+    "title": "Logarithm laws",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P10",
+      "P04"
+    ],
+    "objective": "Logarithm laws — demonstrate the concept or technique independently.",
+    "explanation": "Products inside a log become sums, quotients become differences, and positive arguments raised to powers multiply the log.",
+    "worked": "log₂(8×4)=3+2=5.",
+    "guided": "log₃(81/3)=4−1 → 3.",
+    "independent": "log₂(4³) → 6.",
+    "generator": "Positive exact power arguments; no log(a+b) shortcut; support symbolic simplification only with restricted grammar."
+  },
+  {
+    "id": "P12",
+    "title": "Factors and multiples",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "A49",
+      "A35"
+    ],
+    "objective": "Factors and multiples — demonstrate the concept or technique independently.",
+    "explanation": "A factor divides a number exactly; a multiple is a product of the number and an integer.",
+    "worked": "6 is a factor of 24; 24 is a multiple of 6.",
+    "guided": "Is 7 a factor of 35? 7×5=35 → yes.",
+    "independent": "Smallest positive multiple of 9 greater than 20 → 27.",
+    "generator": "Positive numbers ≤120; zero convention explicit when relevant; don't swap factor and multiple."
+  },
+  {
+    "id": "P13",
+    "title": "Divisibility by 2, 5 and 10",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P12",
+      "F13"
+    ],
+    "objective": "Divisibility by 2, 5 and 10 — demonstrate the concept or technique independently.",
+    "explanation": "The last digit determines divisibility by these divisors because ten is a multiple of each.",
+    "worked": "135 ends in 5: divisible by 5, not 2 or 10.",
+    "guided": "Is 248 divisible by 2? Last digit 8 → yes.",
+    "independent": "Is 470 divisible by 10? → yes.",
+    "generator": "Integers ≤9999; one rule per question, then mixed; don't rely on first digit."
+  },
+  {
+    "id": "P14",
+    "title": "Divisibility by 3 and 9",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P12",
+      "A11"
+    ],
+    "objective": "Divisibility by 3 and 9 — demonstrate the concept or technique independently.",
+    "explanation": "Each power of ten leaves remainder 1 modulo 3 and 9, so the digit sum has the same divisibility.",
+    "worked": "729: 7+2+9=18, divisible by both 3 and 9.",
+    "guided": "123: digit sum 6 → divisible by 3, not 9.",
+    "independent": "Is 342 divisible by 9? → yes.",
+    "generator": "2–4 digits; include near misses; divisibility by 3 does not imply by 9."
+  },
+  {
+    "id": "P15",
+    "title": "Divisibility by 4, 8 and 6",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P12",
+      "A50",
+      "P14"
+    ],
+    "objective": "Divisibility by 4, 8 and 6 — demonstrate the concept or technique independently.",
+    "explanation": "For 4 use last two digits, for 8 last three, since 100 or 1000 is divisible by the respective divisor; 6 requires both 2 and 3.",
+    "worked": "1,236 ends in 36, divisible by 4.",
+    "guided": "312 divisible by 6? Even, sum 6 → yes (requires P14).",
+    "independent": "Is 1,024 divisible by 8? → yes.",
+    "generator": "Numbers with tractable last digits; 6 only after P14; test both conditions."
+  },
+  {
+    "id": "P16",
+    "title": "Divisibility by 11",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P12",
+      "A17"
+    ],
+    "objective": "Divisibility by 11 — demonstrate the concept or technique independently.",
+    "explanation": "Alternating digit sums differ by a multiple of 11 exactly when the number is divisible by 11, since 10≡−1 modulo 11.",
+    "worked": "121: 1−2+1=0 → divisible.",
+    "guided": "Is 352 divisible? 3−5+2=0 → yes.",
+    "independent": "Is 143 divisible by 11? → yes.",
+    "generator": "2–4 digits; include signed alternating sums and multiples of 11; zero counts."
+  },
+  {
+    "id": "P17",
+    "title": "Primes and factorization",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P12",
+      "P13",
+      "P14"
+    ],
+    "objective": "Primes and factorization — demonstrate the concept or technique independently.",
+    "explanation": "A prime has exactly two positive divisors, one and itself. Composite numbers factor into primes. One is neither.",
+    "worked": "36=2×2×3×3.",
+    "guided": "Factor 30: 2×15=2×3×5.",
+    "independent": "Prime factorization of 42 → 2×3×7.",
+    "generator": "Numbers 2–100; primality test with small factors up to root; accept unordered prime factors."
+  },
+  {
+    "id": "P18",
+    "title": "Greatest common divisor",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P17",
+      "A46"
+    ],
+    "objective": "Greatest common divisor — demonstrate the concept or technique independently.",
+    "explanation": "The GCD is the largest positive integer dividing both. Use common prime factors or divide with remainders.",
+    "worked": "GCD(18,24)=6.",
+    "guided": "GCD(12,20): common 2×2 → 4.",
+    "independent": "GCD(15,25) → 5.",
+    "generator": "Positive pairs ≤100; include coprime pairs; do not return a merely common divisor."
+  },
+  {
+    "id": "P19",
+    "title": "Least common multiple",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "P18",
+      "A39"
+    ],
+    "objective": "Least common multiple — demonstrate the concept or technique independently.",
+    "explanation": "The LCM is the smallest positive number divisible by both; take each prime to its largest needed exponent.",
+    "worked": "LCM(6,8)=24.",
+    "guided": "LCM(12,18): 2²×3² → 36.",
+    "independent": "LCM(4,10) → 20.",
+    "generator": "Positive pairs, bounded LCM≤240; distinguish GCD and LCM."
+  },
+  {
+    "id": "P20",
+    "title": "Modular arithmetic and cycles",
+    "version": 1,
+    "worldId": "P",
+    "prerequisites": [
+      "A49",
+      "P01"
+    ],
+    "objective": "Modular arithmetic and cycles — demonstrate the concept or technique independently.",
+    "explanation": "Two integers are congruent modulo d if their remainders match. Replace values by remainders before adding or multiplying.",
+    "worked": "123² mod 10 = 3² mod 10 = 9.",
+    "guided": "17×19 mod 5: 2×4=8 → 3.",
+    "independent": "2⁶ mod 10 → 4.",
+    "generator": "Small modulus 2–12, positive remainder convention; powers with short cycles; define congruence notation."
+  },
+  {
+    "id": "N01",
+    "title": "Magnitude benchmarks",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "F11",
+      "F22",
+      "A19"
+    ],
+    "objective": "Magnitude benchmarks — demonstrate the concept or technique independently.",
+    "explanation": "Compare against easy anchors such as 10, 100 and 1,000 rather than calculate precisely.",
+    "worked": "487 is just below 500 and between 100 and 1,000.",
+    "guided": "Which is closer to 1,000, 850 or 1,090? Distances 150 and 90 → 1,090.",
+    "independent": "Closest to 500: 490 or 530 → 490.",
+    "generator": "Choose anchors and unique nearest candidate; require comparison not unnecessary exactness."
+  },
+  {
+    "id": "N02",
+    "title": "Estimating sums and differences",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "F23",
+      "A08",
+      "A17"
+    ],
+    "objective": "Estimating sums and differences — demonstrate the concept or technique independently.",
+    "explanation": "Round each input to a stated place and perform the simpler operation; the result is approximate.",
+    "worked": "387+596 ≈ 400+600=1,000.",
+    "guided": "Estimate 731−286 by nearest hundred: 700−300 → 400.",
+    "independent": "Estimate 198+403 by nearest hundred → 600.",
+    "generator": "Explicit rounding method, grade its result not exact answer; discuss cancellation in close differences."
+  },
+  {
+    "id": "N03",
+    "title": "Estimating products",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "A38",
+      "F22"
+    ],
+    "objective": "Estimating products — demonstrate the concept or technique independently.",
+    "explanation": "Round factors to convenient scales and multiply. Check order of magnitude before refining.",
+    "worked": "397×51 ≈ 400×50=20,000.",
+    "guided": "198×51 ≈ 200×50 → 10,000.",
+    "independent": "Estimate 61×39 by nearest ten → 2,400.",
+    "generator": "Explicit rounding rule or predeclared interval; use bounded products and unique choices."
+  },
+  {
+    "id": "N04",
+    "title": "Estimating quotients",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "A48",
+      "N01"
+    ],
+    "objective": "Estimating quotients — demonstrate the concept or technique independently.",
+    "explanation": "Replace dividend and divisor with convenient nearby values; avoid rounding divisor to zero.",
+    "worked": "803÷19 ≈ 800÷20=40.",
+    "guided": "Estimate 598÷29 using 600 and 30 → 20.",
+    "independent": "Estimate 1,198÷39 using 1,200 and 40 → 30.",
+    "generator": "Specify rounded values or method; positive divisor; don't claim exact equality."
+  },
+  {
+    "id": "N05",
+    "title": "Significant figures and precision",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "N02",
+      "N03",
+      "R14"
+    ],
+    "objective": "Significant figures and precision — demonstrate the concept or technique independently.",
+    "explanation": "Significant figures describe meaningful digits beginning at the first nonzero digit. Round to match requested precision.",
+    "worked": "3,746 to two significant figures = 3,700.",
+    "guided": "0.04763 to two significant figures → 0.048.",
+    "independent": "12,649 to three significant figures → 12,600.",
+    "generator": "Use exact decimal string rounding; specify significant figures, not decimal places; accept notation preserving requested precision."
+  },
+  {
+    "id": "N06",
+    "title": "Error and tolerance",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "N02",
+      "R24"
+    ],
+    "objective": "Error and tolerance — demonstrate the concept or technique independently.",
+    "explanation": "Absolute error is distance from reference; relative error divides that distance by the reference magnitude.",
+    "worked": "Estimate 98 versus 100: absolute error 2, relative error 2%.",
+    "guided": "Estimate 210 versus 200: error 10/200 → 5%.",
+    "independent": "Absolute error of 49 vs 53 → 4.",
+    "generator": "Nonzero reference for relative error, friendly values; don't confuse error with estimate itself."
+  },
+  {
+    "id": "N07",
+    "title": "Checking answers",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "A46",
+      "A17",
+      "P13"
+    ],
+    "objective": "Checking answers — demonstrate the concept or technique independently.",
+    "explanation": "Use inverse operations, parity, last digits and bounds to reject impossible answers without redoing every calculation.",
+    "worked": "37×24 must be even and near 900; 887 is impossible.",
+    "guided": "Check 96÷8=13: 13×8=104≠96 → false.",
+    "independent": "Could 23×17 end in 2? → no.",
+    "generator": "Construct incorrect distractors violating a specified invariant; note passing a check does not prove correctness."
+  },
+  {
+    "id": "N08",
+    "title": "Units and dimensional analysis",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "R28",
+      "R16"
+    ],
+    "objective": "Units and dimensional analysis — demonstrate the concept or technique independently.",
+    "explanation": "Convert quantities using stated conversion factors and cancel matching units.",
+    "worked": "2.5 km = 2,500 m using 1 km=1,000 m.",
+    "guided": "90 minutes in hours: 90÷60 → 1.5 h.",
+    "independent": "3.2 kg in g → 3,200 g.",
+    "generator": "Provide conversion facts in teaching, use metric/time exact conversions; label required units."
+  },
+  {
+    "id": "N09",
+    "title": "Scale and rates",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "N08",
+      "R28"
+    ],
+    "objective": "Scale and rates — demonstrate the concept or technique independently.",
+    "explanation": "A rate combines different units. Multiply by time or quantity to recover a total, or divide to recover rate.",
+    "worked": "60 km/h for 2.5 h → 150 km.",
+    "guided": "120 km in 2 h → 60 km/h.",
+    "independent": "At 4 pages/min for 15 min → 60 pages.",
+    "generator": "Exact convenient units; distinguish per-unit rate from total."
+  },
+  {
+    "id": "N10",
+    "title": "Fermi estimation",
+    "version": 1,
+    "worldId": "N",
+    "prerequisites": [
+      "N03",
+      "N06",
+      "R28"
+    ],
+    "objective": "Fermi estimation — demonstrate the concept or technique independently.",
+    "explanation": "Break an uncertain question into plausible factors, state assumptions, and check units. There may be many defensible answers.",
+    "worked": "100 homes × 2 residents × 3 meals/day ≈ 600 meals/day.",
+    "guided": "Given 200 students × 2 coffees/week, estimate weekly coffees → 400.",
+    "independent": "Given 80 homes and 1.5 cars/home on average, estimate cars → 120.",
+    "generator": "Grade fixed-assumption prompts exactly or by stated range; open assumptions use rubric/self-reflection, not automatic mastery."
+  },
+  {
+    "id": "L01",
+    "title": "Variables and substitution",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "A60",
+      "F17"
+    ],
+    "objective": "Variables and substitution — demonstrate the concept or technique independently.",
+    "explanation": "A variable represents a number. Substitute the supplied value and evaluate with normal precedence.",
+    "worked": "For x=4, 3x+2=12+2=14.",
+    "guided": "For a=5, 2a−3 → 7.",
+    "independent": "For x=3, 4x+1 → 13.",
+    "generator": "Small integer values and expressions; teach implied multiplication; grade numeric result."
+  },
+  {
+    "id": "L02",
+    "title": "Combining like terms",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L01",
+      "A56"
+    ],
+    "objective": "Combining like terms — demonstrate the concept or technique independently.",
+    "explanation": "Like terms share the same variable part; combine their coefficients, not their exponents.",
+    "worked": "3x+5x=8x.",
+    "guided": "7a−2a+3a → 8a.",
+    "independent": "4x+2x−x → 5x.",
+    "generator": "Single-variable linear expressions, small signed coefficients; symbolic canonical coefficient; do not combine unlike terms."
+  },
+  {
+    "id": "L03",
+    "title": "One-step equations",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L01",
+      "F15",
+      "A12"
+    ],
+    "objective": "One-step equations — demonstrate the concept or technique independently.",
+    "explanation": "Keep equality balanced by performing the same inverse operation on both sides.",
+    "worked": "x+7=12 → x=5.",
+    "guided": "4x=20: divide both by 4 → x=5.",
+    "independent": "x−9=6 → 15.",
+    "generator": "Generate known integer solution then equation; nonzero multipliers; check by substitution."
+  },
+  {
+    "id": "L04",
+    "title": "Two-step linear equations",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L03",
+      "A60"
+    ],
+    "objective": "Two-step linear equations — demonstrate the concept or technique independently.",
+    "explanation": "Undo operations in reverse order while keeping both sides equal.",
+    "worked": "3x+17=41 → 3x=24 → x=8.",
+    "guided": "5x−4=21: add 4, divide by 5 → 5.",
+    "independent": "4x+3=31 → x=7.",
+    "generator": "Generate from small integer x and nonzero a; allow signed values after A59."
+  },
+  {
+    "id": "L05",
+    "title": "Equations with variables on both sides",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L04",
+      "L02"
+    ],
+    "objective": "Equations with variables on both sides — demonstrate the concept or technique independently.",
+    "explanation": "Collect variable terms on one side and constants on the other, then divide by the resulting nonzero coefficient.",
+    "worked": "5x+2=3x+10 → 2x=8 → x=4.",
+    "guided": "7x−3=4x+9 → 3x=12 → 4.",
+    "independent": "6x+1=2x+17 → 4.",
+    "generator": "Construct distinct coefficients and known solution; no identity/no-solution until explicitly taught."
+  },
+  {
+    "id": "L06",
+    "title": "Inequalities",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L03",
+      "A55"
+    ],
+    "objective": "Inequalities — demonstrate the concept or technique independently.",
+    "explanation": "An inequality describes a set of values. Adding/subtracting preserves direction; multiplying or dividing by a negative reverses it.",
+    "worked": "−2x<6 → x>−3.",
+    "guided": "x+4≤9 → x≤5.",
+    "independent": "−3x≥12 → x≤−4.",
+    "generator": "Simple one/two-step bounds; exact symbolic inequality with orientation equivalence; teach sign flip via number line."
+  },
+  {
+    "id": "L07",
+    "title": "Distributive property and expansion",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L02",
+      "A36"
+    ],
+    "objective": "Distributive property and expansion — demonstrate the concept or technique independently.",
+    "explanation": "Multiply the outside factor by every term inside the parentheses.",
+    "worked": "3(x+4)=3x+12.",
+    "guided": "−2(x−5)=−2x+10.",
+    "independent": "4(x+3) → 4x+12.",
+    "generator": "Small linear expressions; grade equivalent expanded polynomial, not string matching."
+  },
+  {
+    "id": "L08",
+    "title": "Binomial products",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L07",
+      "P02"
+    ],
+    "objective": "Binomial products — demonstrate the concept or technique independently.",
+    "explanation": "Every term in one binomial multiplies each term in the other; combine like terms.",
+    "worked": "(x+2)(x+3)=x²+5x+6.",
+    "guided": "(x+4)²=x²+8x+16.",
+    "independent": "(x+1)(x+5) → x²+6x+5.",
+    "generator": "Monic small integer binomials; signed later; include middle cross term."
+  },
+  {
+    "id": "L09",
+    "title": "Factoring",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L07",
+      "L08",
+      "P06"
+    ],
+    "objective": "Factoring — demonstrate the concept or technique independently.",
+    "explanation": "Factoring reverses expansion; extract common factors or find a pair with the required sum and product.",
+    "worked": "x²+5x+6=(x+2)(x+3).",
+    "guided": "x²−16=(x−4)(x+4).",
+    "independent": "x²+7x+12 → (x+3)(x+4).",
+    "generator": "Generate from known integer factors; require factor form, accept reversed order; no arbitrary irreducible quadratics."
+  },
+  {
+    "id": "L10",
+    "title": "Solving factorable quadratics",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L09",
+      "L03"
+    ],
+    "objective": "Solving factorable quadratics — demonstrate the concept or technique independently.",
+    "explanation": "If a product equals zero, at least one factor is zero. Factor and solve both simple equations.",
+    "worked": "x²−9=0 → (x−3)(x+3)=0 → x=±3.",
+    "guided": "x²−5x+6=0 → roots 2 and 3.",
+    "independent": "x²−x−6=0 → −2,3.",
+    "generator": "Construct integer roots, accept unordered set, include repeated roots; do not divide away a possible zero root."
+  },
+  {
+    "id": "L11",
+    "title": "Small systems of equations",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L04",
+      "L02"
+    ],
+    "objective": "Small systems of equations — demonstrate the concept or technique independently.",
+    "explanation": "A solution satisfies both equations. Add/subtract equations to cancel one variable or substitute a known expression.",
+    "worked": "x+y=12, x−y=4: 2x=16, x=8,y=4.",
+    "guided": "a+b=10,a−b=2 → a=6,b=4.",
+    "independent": "x+y=14,x−y=6 → x=10,y=4.",
+    "generator": "Construct integer solutions, nonsingular small systems; labeled answers; verify both equations."
+  },
+  {
+    "id": "L12",
+    "title": "Arithmetic sequences",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "F24",
+      "A39"
+    ],
+    "objective": "Arithmetic sequences — demonstrate the concept or technique independently.",
+    "explanation": "A constant difference d adds each step. The nth term equals first+(n−1)d.",
+    "worked": "2,5,8,…: 10th term=2+9×3=29.",
+    "guided": "4,9,14,… sixth term=4+5×5 → 29.",
+    "independent": "7,11,15,… fifth term → 23.",
+    "generator": "Explicit first index, constant step; small n; avoid n vs n−1 error."
+  },
+  {
+    "id": "L13",
+    "title": "Arithmetic series",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L12",
+      "A53"
+    ],
+    "objective": "Arithmetic series — demonstrate the concept or technique independently.",
+    "explanation": "Pair first and last terms to see that sum = number of terms × average of endpoints.",
+    "worked": "1+…+10 = 10×11/2=55.",
+    "guided": "Sum 2+4+6+8+10: 5×6 → 30.",
+    "independent": "Sum 1 through 20 → 210.",
+    "generator": "Generate finite arithmetic sequence, n≤30; average may be half-integer; grade exact."
+  },
+  {
+    "id": "L14",
+    "title": "Geometric sequences",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "P01",
+      "F24"
+    ],
+    "objective": "Geometric sequences — demonstrate the concept or technique independently.",
+    "explanation": "Each term multiplies by a fixed ratio r. The nth term is first×r^(n−1).",
+    "worked": "3,6,12,… fifth term =3×2⁴=48.",
+    "guided": "2,6,18,… fourth term → 54.",
+    "independent": "5,10,20,… fifth term → 80.",
+    "generator": "Ratios 2,3,1/2, simple terms and small n; explain difference vs ratio."
+  },
+  {
+    "id": "L15",
+    "title": "Finite geometric sums",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L14",
+      "P04"
+    ],
+    "objective": "Finite geometric sums — demonstrate the concept or technique independently.",
+    "explanation": "Multiply a finite sum by its ratio and subtract the original to cancel middle terms; for ratio r≠1, sum=a(1−r^n)/(1−r).",
+    "worked": "1+2+4+8=15; doubling gives 2+4+8+16, difference 15.",
+    "guided": "3+6+12+24=3×(16−1) → 45.",
+    "independent": "1+3+9+27 → 40.",
+    "generator": "Small n and ratio 2 or 3 initially; r=1 handled as na; don't use infinite formula on finite sums."
+  },
+  {
+    "id": "L16",
+    "title": "Functions and notation",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L01"
+    ],
+    "objective": "Functions and notation — demonstrate the concept or technique independently.",
+    "explanation": "A function assigns exactly one output to each allowed input. f(x) names the output at x, not f times x.",
+    "worked": "f(x)=2x+1 gives f(3)=7.",
+    "guided": "g(t)=t² (after P02), g(4) → 16.",
+    "independent": "f(x)=3x−2, f(5) → 13.",
+    "generator": "Simple function evaluation, explicit domain if needed; reject treating f as a factor."
+  },
+  {
+    "id": "L17",
+    "title": "Compositions and inverse functions",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L16",
+      "L04"
+    ],
+    "objective": "Compositions and inverse functions — demonstrate the concept or technique independently.",
+    "explanation": "Composition feeds one output into another. An inverse reverses a one-to-one function on its stated domain.",
+    "worked": "f(x)=2x+1, g(x)=x−3: f(g(5))=f(2)=5.",
+    "guided": "For f(x)=3x+2, recover input producing 14: (14−2)/3 → 4.",
+    "independent": "f(x)=x+4,g(x)=2x; g(f(3)) → 14.",
+    "generator": "Linear functions with nonzero slopes; distinguish composition order; inverse notation not reciprocal."
+  },
+  {
+    "id": "L18",
+    "title": "Linear graphs and slope",
+    "version": 1,
+    "worldId": "L",
+    "prerequisites": [
+      "L16",
+      "L04",
+      "R28"
+    ],
+    "objective": "Linear graphs and slope — demonstrate the concept or technique independently.",
+    "explanation": "Slope is change in output divided by change in input; y=mx+b has slope m and vertical intercept b.",
+    "worked": "y=3x+2: slope 3, intercept 2.",
+    "guided": "Points (1,4),(3,10): slope (10−4)/(3−1) → 3.",
+    "independent": "Slope through (0,5),(2,1) → −2.",
+    "generator": "Small coordinates, distinct x; show labeled axes; vertical line explicitly undefined."
+  },
+  {
+    "id": "G01",
+    "title": "Angles and degrees",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "F05",
+      "A08"
+    ],
+    "objective": "Angles and degrees — demonstrate the concept or technique independently.",
+    "explanation": "An angle measures rotation between rays. A right angle is 90°, a straight angle 180°, and a full turn 360°.",
+    "worked": "A quarter turn is 90°.",
+    "guided": "Half of a straight angle: 180÷2 → 90°.",
+    "independent": "Three quarter turns → 270°.",
+    "generator": "Draw unambiguous labeled rays/arcs; ask angle facts, not visual measurement from an imprecise sketch."
+  },
+  {
+    "id": "G02",
+    "title": "Complementary and supplementary angles",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G01",
+      "A17"
+    ],
+    "objective": "Complementary and supplementary angles — demonstrate the concept or technique independently.",
+    "explanation": "Complementary angles sum to 90°; supplementary angles sum to 180°.",
+    "worked": "Complement of 35° is 55°.",
+    "guided": "Supplement of 115°: 180−115 → 65°.",
+    "independent": "Complement of 28° → 62°.",
+    "generator": "Angles within target; specify relationship, distinguish 90 and 180."
+  },
+  {
+    "id": "G03",
+    "title": "Triangle angle sum",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G02",
+      "A11"
+    ],
+    "objective": "Triangle angle sum — demonstrate the concept or technique independently.",
+    "explanation": "The interior angles of a Euclidean triangle sum to 180°. Subtract the two known angles to find the third.",
+    "worked": "50°+60° leaves 70°.",
+    "guided": "Angles 40°, 90°: 180−130 → 50°.",
+    "independent": "Angles 45°, 65°: third → 70°.",
+    "generator": "Generate positive triples summing to 180; specify Euclidean plane."
+  },
+  {
+    "id": "G04",
+    "title": "Perimeter",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "A11",
+      "A24"
+    ],
+    "objective": "Perimeter — demonstrate the concept or technique independently.",
+    "explanation": "Perimeter is total boundary length. Rectangles have two equal pairs of sides, so perimeter=2(l+w).",
+    "worked": "Rectangle 8 by 5: 2×13=26.",
+    "guided": "Square side 7: four sides → 28.",
+    "independent": "Rectangle 9 by 4 → 26.",
+    "generator": "Small lengths; distinguish length units from square units and perimeter from area."
+  },
+  {
+    "id": "G05",
+    "title": "Rectangle and triangle area",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "A35",
+      "A39"
+    ],
+    "objective": "Rectangle and triangle area — demonstrate the concept or technique independently.",
+    "explanation": "Area counts square units. Rectangle area is length×width. A triangle is half a rectangle/parallelogram of same base and perpendicular height.",
+    "worked": "Triangle base 8, height 6: 8×6÷2=24.",
+    "guided": "Rectangle 9 by 7 → 63.",
+    "independent": "Triangle base 12, height 5 → 30.",
+    "generator": "Friendly dimensions, perpendicular height explicit; exact rational halves permitted."
+  },
+  {
+    "id": "G06",
+    "title": "Composite area and symmetry",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G05",
+      "A17"
+    ],
+    "objective": "Composite area and symmetry — demonstrate the concept or technique independently.",
+    "explanation": "Break a shape into nonoverlapping simpler pieces, or subtract missing area from a larger shape.",
+    "worked": "A 10×8 rectangle minus a 3×2 corner: 80−6=74.",
+    "guided": "Two disjoint rectangles 4×5 and 3×2: 20+6 → 26.",
+    "independent": "8×8 square missing 2×3 corner → 58.",
+    "generator": "Diagrams with labeled dimensions and consistent shapes; no overlap unless explicitly subtracted."
+  },
+  {
+    "id": "G07",
+    "title": "Volume and surface area",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G05",
+      "P02"
+    ],
+    "objective": "Volume and surface area — demonstrate the concept or technique independently.",
+    "explanation": "Volume counts cubic units, so cuboid volume=lwh. Surface area adds the areas of its six faces.",
+    "worked": "2×3×4 cuboid: volume 24; surface 2(6+8+12)=52.",
+    "guided": "Cube side 3: volume 27, surface 6×9 → 54.",
+    "independent": "Cuboid 2×5×6 volume → 60.",
+    "generator": "Dimensions 1–12, friendly products; explicitly ask volume or surface, correct units."
+  },
+  {
+    "id": "G08",
+    "title": "Similar triangles",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "R26",
+      "G03"
+    ],
+    "objective": "Similar triangles — demonstrate the concept or technique independently.",
+    "explanation": "Similar shapes have equal corresponding angles and proportional side lengths. Use matching sides to find scale.",
+    "worked": "Sides 3,4,5 scaled by 2 become 6,8,10.",
+    "guided": "Corresponding short sides 4 and 12, other original side 5 → 15.",
+    "independent": "Scale factor 3/2 applied to side 8 → 12.",
+    "generator": "State similarity and corresponding sides; construct exact ratios; don't assume merely similar-looking diagrams are similar."
+  },
+  {
+    "id": "G09",
+    "title": "Pythagorean theorem",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "P02",
+      "P07",
+      "G03"
+    ],
+    "objective": "Pythagorean theorem — demonstrate the concept or technique independently.",
+    "explanation": "For a right triangle, squared hypotenuse equals the sum of squared legs. The hypotenuse is opposite the right angle.",
+    "worked": "Legs 9,12: 81+144=225; √225=15.",
+    "guided": "Hypotenuse 13, leg 5: √(169−25) → 12.",
+    "independent": "Legs 6,8 → 10.",
+    "generator": "Use integer triples and scaled triples initially; allow exact radicals after P08. Do not add legs directly."
+  },
+  {
+    "id": "G10",
+    "title": "Coordinate geometry",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "L18",
+      "R15"
+    ],
+    "objective": "Coordinate geometry — demonstrate the concept or technique independently.",
+    "explanation": "Coordinates locate a point. Midpoint averages each coordinate; slope is rise/run.",
+    "worked": "Midpoint of (2,4) and (6,8) is (4,6).",
+    "guided": "Slope between (1,2),(3,6): 4/2 → 2.",
+    "independent": "Midpoint of (0,2),(4,6) → (2,4).",
+    "generator": "Small integer coordinates, labeled pair; vertical slope undefined."
+  },
+  {
+    "id": "G11",
+    "title": "Coordinate distance",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G09",
+      "G10"
+    ],
+    "objective": "Coordinate distance — demonstrate the concept or technique independently.",
+    "explanation": "Horizontal and vertical differences form legs of a right triangle, so distance is √(Δx²+Δy²).",
+    "worked": "From (1,1) to (4,5): √(9+16)=5.",
+    "guided": "From (0,0) to (6,8): √100 → 10.",
+    "independent": "From (2,3) to (5,7) → 5.",
+    "generator": "Choose coordinate differences forming triples or axis-aligned distances; exact radicals later."
+  },
+  {
+    "id": "G12",
+    "title": "Radians",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G01",
+      "R10"
+    ],
+    "objective": "Radians — demonstrate the concept or technique independently.",
+    "explanation": "A radian measures angle by arc length divided by radius. The constant π is the ratio of a circle’s circumference to its diameter. One full revolution is 2π radians, equivalent to 360°.",
+    "worked": "180°=π radians, 90°=π/2.",
+    "guided": "Convert 60°: 60/180×π → π/3.",
+    "independent": "45° in radians → π/4.",
+    "generator": "Standard multiples of 15°, 30°,45°; accept equivalent symbolic fractions of π; do not require decimal π."
+  },
+  {
+    "id": "G13",
+    "title": "Right-triangle trigonometric ratios",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G09",
+      "R04"
+    ],
+    "objective": "Right-triangle trigonometric ratios — demonstrate the concept or technique independently.",
+    "explanation": "Relative to an acute angle, sine=opposite/hypotenuse, cosine=adjacent/hypotenuse, tangent=opposite/adjacent.",
+    "worked": "Opposite 3, adjacent 4, hypotenuse 5: sin=3/5.",
+    "guided": "For same triangle, cosine → 4/5.",
+    "independent": "Tangent with opposite 5 and adjacent 12 → 5/12.",
+    "generator": "Explicit reference angle, right triangle; grade exact rational; do not confuse opposite with adjacent."
+  },
+  {
+    "id": "G14",
+    "title": "Standard angle values",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G12",
+      "G13",
+      "G08",
+      "P08"
+    ],
+    "objective": "Standard angle values — demonstrate the concept or technique independently.",
+    "explanation": "Use special right triangles: 30–60–90 sides 1:√3:2; 45–45–90 sides 1:1:√2.",
+    "worked": "sin 30°=1/2; cos 60°=1/2.",
+    "guided": "tan 45°=1/1 → 1.",
+    "independent": "sin 60° → √3/2.",
+    "generator": "Angles 0°,30°,45°,60°,90° after endpoint explanation; undefined tan 90°; exact symbolic forms."
+  },
+  {
+    "id": "G15",
+    "title": "Unit circle and quadrant signs",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G14",
+      "G10"
+    ],
+    "objective": "Unit circle and quadrant signs — demonstrate the concept or technique independently.",
+    "explanation": "The unit-circle point at angle θ is (cos θ,sin θ). Signs follow x and y coordinates by quadrant.",
+    "worked": "At 150° the reference angle is 30°, sin=1/2, cos=−√3/2.",
+    "guided": "At 225°, both coordinates negative; sin → −√2/2.",
+    "independent": "cos 120° → −1/2.",
+    "generator": "Standard angles including axes, degrees/radians explicit; do not confuse reference and full angle."
+  },
+  {
+    "id": "G16",
+    "title": "Basic trigonometric identities",
+    "version": 1,
+    "worldId": "G",
+    "prerequisites": [
+      "G15",
+      "P02",
+      "L08"
+    ],
+    "objective": "Basic trigonometric identities — demonstrate the concept or technique independently.",
+    "explanation": "A unit-circle point obeys x²+y²=1, hence sin²θ+cos²θ=1. Tangent is sin/cos when cosine is nonzero.",
+    "worked": "If sin θ=3/5 and θ acute, cos θ=√(1−9/25)=4/5.",
+    "guided": "Acute angle with cos=12/13: sin → 5/13.",
+    "independent": "sin²30°+cos²30° → 1.",
+    "generator": "Use triples and standard angles; specify quadrant when recovering sign; no division by zero."
+  },
+  {
+    "id": "S01",
+    "title": "Sample spaces and simple probability",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "R01",
+      "R04"
+    ],
+    "objective": "Sample spaces and simple probability — demonstrate the concept or technique independently.",
+    "explanation": "A sample space lists possible outcomes. With equally likely outcomes, probability is favorable outcomes divided by all outcomes.",
+    "worked": "Fair die: P(even)=3/6=1/2.",
+    "guided": "Fair coin: P(heads)=1/2.",
+    "independent": "Fair die: P(5 or 6) → 1/3.",
+    "generator": "Small explicitly equally likely sample spaces; otherwise supply weights. Do not assume all outcomes are equally likely."
+  },
+  {
+    "id": "S02",
+    "title": "Complement rule",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S01",
+      "R09"
+    ],
+    "objective": "Complement rule — demonstrate the concept or technique independently.",
+    "explanation": "An event and its complement cover all possibilities without overlap, so P(not A)=1−P(A).",
+    "worked": "If rain probability is 1/4, no rain is 3/4.",
+    "guided": "P(not rolling a 6) on fair die → 5/6.",
+    "independent": "P(not A) when P(A)=0.3 → 0.7.",
+    "generator": "Exact probabilities; specify exhaustive binary complement, never negative."
+  },
+  {
+    "id": "S03",
+    "title": "Independent events",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S01",
+      "R10"
+    ],
+    "objective": "Independent events — demonstrate the concept or technique independently.",
+    "explanation": "Independence means learning one outcome does not alter the probability of the other. Multiply probabilities for both.",
+    "worked": "Two independent fair heads: 1/2×1/2=1/4.",
+    "guided": "Two independent fair die sixes → 1/36.",
+    "independent": "Independent events with probabilities 1/3 and 1/2; both → 1/6.",
+    "generator": "Independence stated, small fractions; not add probabilities for both."
+  },
+  {
+    "id": "S04",
+    "title": "At least one success",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S03",
+      "S02"
+    ],
+    "objective": "At least one success — demonstrate the concept or technique independently.",
+    "explanation": "For independent trials, calculate none and subtract from one.",
+    "worked": "At least one head in three fair flips: 1−1/8=7/8.",
+    "guided": "At least one six in two fair independent rolls: 1−25/36 → 11/36.",
+    "independent": "At least one head in two flips → 3/4.",
+    "generator": "2–4 independent trials with convenient probabilities; distinguish exactly one from at least one."
+  },
+  {
+    "id": "S05",
+    "title": "Union and overlap",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S01",
+      "R08"
+    ],
+    "objective": "Union and overlap — demonstrate the concept or technique independently.",
+    "explanation": "For A or B (inclusive), add probabilities and subtract overlap because it was counted twice.",
+    "worked": "P(A)=1/2,P(B)=1/3,P(both)=1/6; union=2/3.",
+    "guided": "Disjoint events 1/4 and 1/2: union → 3/4.",
+    "independent": "P(A)=0.4,P(B)=0.3,P(both)=0.1; union → 0.6.",
+    "generator": "Generate valid joint probability table; specify inclusive or; never subtract arbitrary impossible overlap."
+  },
+  {
+    "id": "S06",
+    "title": "Conditional probability",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S01",
+      "R11"
+    ],
+    "objective": "Conditional probability — demonstrate the concept or technique independently.",
+    "explanation": "Restrict attention to outcomes in the given event. P(A given B)=P(A and B)/P(B), with P(B)>0.",
+    "worked": "Among even die rolls 2,4,6, chance of 6 is 1/3.",
+    "guided": "Given a card is red in a stated equal four-card set {red 1,red 2,black 1,black 2}, chance it is red 1 → 1/2.",
+    "independent": "Of 10 people, 4 play chess and 2 of those play tennis. Given chess, tennis → 1/2.",
+    "generator": "Small count tables and conditional events; denominator conditional group, not all outcomes."
+  },
+  {
+    "id": "S07",
+    "title": "Dependent trials and probability trees",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S06",
+      "R10"
+    ],
+    "objective": "Dependent trials and probability trees — demonstrate the concept or technique independently.",
+    "explanation": "After sampling without replacement, update the remaining counts. Multiply conditional probabilities along each branch.",
+    "worked": "Bag 3 red,2 blue; two red without replacement: 3/5×2/4=3/10.",
+    "guided": "Bag 2 red,2 blue; red then blue without replacement: 2/4×2/3 → 1/3.",
+    "independent": "Bag 4 red,1 blue; two red → 3/5.",
+    "generator": "Small populations, clear replacement policy; never assume unchanged denominators."
+  },
+  {
+    "id": "S08",
+    "title": "Bayes' theorem through counts",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S06",
+      "S07",
+      "R08"
+    ],
+    "objective": "Bayes' theorem through counts — demonstrate the concept or technique independently.",
+    "explanation": "Reverse a conditional probability by building a joint count table and conditioning on the observed evidence.",
+    "worked": "Of 100, 10 have a trait; 8 of those test positive; 9 of other 90 test positive. Given positive, trait probability=8/17.",
+    "guided": "20 with trait, 10 positive; 80 without, 10 positive. Among 20 positives → 1/2.",
+    "independent": "5 trait-positive and 15 nontrait-positive; given positive, trait → 1/4.",
+    "generator": "Construct integer counts first; supply base rates or frequencies; distinguish P(test given trait) from P(trait given test)."
+  },
+  {
+    "id": "S09",
+    "title": "Fundamental counting principle",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "A35"
+    ],
+    "objective": "Fundamental counting principle — demonstrate the concept or technique independently.",
+    "explanation": "If a choice has m options and every option allows n subsequent options, there are mn ordered pairs.",
+    "worked": "3 shirts and 4 pants → 12 outfits.",
+    "guided": "2 starters,3 mains,2 desserts → 12 menus.",
+    "independent": "5 hats and 3 shirts → 15.",
+    "generator": "Small independent choice sets, explicitly unrestricted combinations; if restrictions exist count valid options separately."
+  },
+  {
+    "id": "S10",
+    "title": "Factorials and permutations",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S09",
+      "P01"
+    ],
+    "objective": "Factorials and permutations — demonstrate the concept or technique independently.",
+    "explanation": "Arrange n distinct items: n choices first, n−1 next, down to one. This is n!; 0!=1 for the empty arrangement.",
+    "worked": "4!=4×3×2×1=24.",
+    "guided": "Arrange 5 distinct books: 5×24 → 120.",
+    "independent": "3! → 6.",
+    "generator": "n 0–7, later ordered k-of-n using falling product; no repeated objects without special instruction."
+  },
+  {
+    "id": "S11",
+    "title": "Combinations",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S10",
+      "A48"
+    ],
+    "objective": "Combinations — demonstrate the concept or technique independently.",
+    "explanation": "To choose k distinct objects without order, divide the ordered arrangements by k!, since each subset was counted k! times.",
+    "worked": "Choose 2 of 6: 6×5/2=15.",
+    "guided": "Choose 3 of 5: 5×4×3/6 → 10.",
+    "independent": "Choose 2 of 8 → 28.",
+    "generator": "n≤12, k≤3 or use symmetry n−k; support k=0 and k=n; distinguish ordered choice."
+  },
+  {
+    "id": "S12",
+    "title": "Exactly k successes",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S11",
+      "S03"
+    ],
+    "objective": "Exactly k successes — demonstrate the concept or technique independently.",
+    "explanation": "For identical independent Bernoulli trials, each specified success pattern has probability p^k(1−p)^(n−k); multiply by number of patterns.",
+    "worked": "Exactly 2 heads in 3 fair flips: 3×1/8=3/8.",
+    "guided": "Exactly one head in 3 fair flips: 3×1/8 → 3/8.",
+    "independent": "Exactly two heads in four fair flips → 3/8.",
+    "generator": "n≤5 initially, fair coins or friendly probabilities; independence stated; don't omit combinations."
+  },
+  {
+    "id": "S13",
+    "title": "Expected value",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "R10",
+      "R08",
+      "S01"
+    ],
+    "objective": "Expected value — demonstrate the concept or technique independently.",
+    "explanation": "Expected value is a probability-weighted average of possible numeric outcomes, not a guaranteed outcome.",
+    "worked": "30% chance of $80, otherwise $0: 0.3×80=$24.",
+    "guided": "Half chance $10, half $0 → $5.",
+    "independent": "25% chance $40, otherwise $0 → $10.",
+    "generator": "2–3 outcomes with probabilities summing to one, exact values; use signed outcomes after A56."
+  },
+  {
+    "id": "S14",
+    "title": "Fair games and net payoff",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S13",
+      "A56"
+    ],
+    "objective": "Fair games and net payoff — demonstrate the concept or technique independently.",
+    "explanation": "A fair entry price equals expected gross payout if only expected money matters; subtract entry fee to obtain net expected value.",
+    "worked": "Equal chance of $0 or $20 gives fair price $10; paying $8 gives EV +$2.",
+    "guided": "30% gain $100, otherwise lose $20: 30−14 → $16.",
+    "independent": "Game pays $12 with probability 1/2, otherwise $0; cost $4 → net EV $2.",
+    "generator": "Specify gross versus net and fee; educational simulation only; EV does not guarantee profit."
+  },
+  {
+    "id": "S15",
+    "title": "Arithmetic mean",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "A11",
+      "A48"
+    ],
+    "objective": "Arithmetic mean — demonstrate the concept or technique independently.",
+    "explanation": "Mean balances a sum across all observations: sum/count. Use deviations from an easy anchor when convenient.",
+    "worked": "Mean of 8,10,12 = 30/3=10.",
+    "guided": "Mean 19,20,21,24: anchor 20, deviations sum 4 → 21.",
+    "independent": "Mean 5,7,9 → 7.",
+    "generator": "3–6 values with easy total; allow exact fraction; do not average endpoints unless symmetric."
+  },
+  {
+    "id": "S16",
+    "title": "Median, mode and range",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "F06",
+      "R19"
+    ],
+    "objective": "Median, mode and range — demonstrate the concept or technique independently.",
+    "explanation": "Median is the middle sorted value (average two middle values if even count); mode is most frequent; range is max−min.",
+    "worked": "2,4,4,9: median 4, mode 4, range 7.",
+    "guided": "3,7,1,5 sorted 1,3,5,7; median → 4.",
+    "independent": "Range of 2,8,5 → 6.",
+    "generator": "3–7 values; explicitly ask statistic, handle no unique mode by stated convention."
+  },
+  {
+    "id": "S17",
+    "title": "Variance and standard deviation",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S15",
+      "P02",
+      "R08"
+    ],
+    "objective": "Variance and standard deviation — demonstrate the concept or technique independently.",
+    "explanation": "Population variance is average squared deviation from population mean; standard deviation is its principal square root.",
+    "worked": "Data 2,4,6: mean 4, squared deviations 4,0,4; variance 8/3.",
+    "guided": "Data 1,3: mean 2; variance 1, SD → 1.",
+    "independent": "Population variance of 0,4 → 4.",
+    "generator": "2–4 symmetric small values, population variance explicitly; avoid sample denominator ambiguity; exact radicals after P08."
+  },
+  {
+    "id": "S18",
+    "title": "Statistical intuition",
+    "version": 1,
+    "worldId": "S",
+    "prerequisites": [
+      "S15",
+      "S17"
+    ],
+    "objective": "Statistical intuition — demonstrate the concept or technique independently.",
+    "explanation": "Equal means can hide different spreads. Outliers can shift the mean more than median. A small sample is not proof of a population trend.",
+    "worked": "{4,5,6} and {0,5,10} both average 5; second more spread.",
+    "guided": "Data 1,2,3,4,100; median remains 3; mean increases from replacing 5 by 100.",
+    "independent": "More spread: {9,10,11} or {1,10,19} → second.",
+    "generator": "Conceptual comparison with unambiguous construction; explain variability rather than claim exact predictive certainty."
+  },
+  {
+    "id": "X01",
+    "title": "Propositions and negation",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "F15",
+      "F04"
+    ],
+    "objective": "Propositions and negation — demonstrate the concept or technique independently.",
+    "explanation": "A proposition has a truth value. Negation reverses that value.",
+    "worked": "Statement 3<5 is true; its negation 3≥5 is false.",
+    "guided": "Negate 'x>4' → x≤4.",
+    "independent": "Negate 'all objects are red' → at least one is not red.",
+    "generator": "Conceptual prompts with clear domain; don't confuse 'not all' with 'none'."
+  },
+  {
+    "id": "X02",
+    "title": "And, or, implication",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X01"
+    ],
+    "objective": "And, or, implication — demonstrate the concept or technique independently.",
+    "explanation": "And requires both; inclusive or at least one; implication P→Q is false only if P true and Q false.",
+    "worked": "True AND false is false; true OR false is true.",
+    "guided": "P true, Q false: P→Q → false.",
+    "independent": "False OR true → true.",
+    "generator": "Truth table combinations; explain inclusive vs exclusive or; implication is not converse."
+  },
+  {
+    "id": "X03",
+    "title": "Necessary and sufficient conditions",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X02"
+    ],
+    "objective": "Necessary and sufficient conditions — demonstrate the concept or technique independently.",
+    "explanation": "P is sufficient for Q if P guarantees Q; Q is necessary for P. The converse need not hold.",
+    "worked": "Divisible by 4 guarantees even; even is necessary but not sufficient for divisibility by 4.",
+    "guided": "Multiple of 10 implies multiple of 5; does converse hold? 5 is counterexample → no.",
+    "independent": "Is being a square sufficient to be nonnegative over integers? → yes.",
+    "generator": "Conceptual counterexamples with defined domains; no ambiguous real-world implication."
+  },
+  {
+    "id": "X04",
+    "title": "Sets and membership",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X01",
+      "F06"
+    ],
+    "objective": "Sets and membership — demonstrate the concept or technique independently.",
+    "explanation": "A set is a collection of distinct elements. Union collects all elements; intersection collects shared elements.",
+    "worked": "A={1,2},B={2,3}: union={1,2,3}, intersection={2}.",
+    "guided": "A={2,4,6},B={1,2,3}: intersection → {2}.",
+    "independent": "Number of elements in {1,2,2,3} → 3.",
+    "generator": "Small finite sets; unordered answer comparison; duplicates ignored."
+  },
+  {
+    "id": "X05",
+    "title": "Counting sets and inclusion-exclusion",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X04",
+      "A11"
+    ],
+    "objective": "Counting sets and inclusion-exclusion — demonstrate the concept or technique independently.",
+    "explanation": "Count union as sum of set sizes minus intersection size to undo double counting.",
+    "worked": "10 like A, 8 like B, 3 both → 15 at least one.",
+    "guided": "12 and 9 with overlap 5 → 16.",
+    "independent": "5 and 6 with overlap 2 → 9.",
+    "generator": "Construct nonnegative consistent overlap; distinguish none/either/both."
+  },
+  {
+    "id": "X06",
+    "title": "Proof intuition and counterexamples",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X03",
+      "P13",
+      "P17"
+    ],
+    "objective": "Proof intuition and counterexamples — demonstrate the concept or technique independently.",
+    "explanation": "A universal claim is disproved by a single valid counterexample. Examples supporting a claim do not by themselves prove it.",
+    "worked": "Claim all odd numbers are prime: 9 is odd but composite.",
+    "guided": "Claim all multiples of 3 are odd: 6 is a counterexample.",
+    "independent": "Counterexample to 'every even integer is divisible by 4' → e.g. 6.",
+    "generator": "Conceptual, grade any valid counterexample by predicate; avoid demanding one canonical response."
+  },
+  {
+    "id": "X07",
+    "title": "Graph basics",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X04",
+      "A01"
+    ],
+    "objective": "Graph basics — demonstrate the concept or technique independently.",
+    "explanation": "A graph consists of vertices and edges. In an undirected simple graph, the sum of degrees is twice the number of edges.",
+    "worked": "Degrees 2,2,2 in a triangle sum 6, so 3 edges.",
+    "guided": "Degrees 1,2,1: sum 4 → 2 edges.",
+    "independent": "Complete graph on 4 vertices has edges → 6.",
+    "generator": "Generate actual small simple graph then ask degrees/edges; no impossible degree sequence."
+  },
+  {
+    "id": "X08",
+    "title": "Vectors and dot products",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "A56",
+      "A35"
+    ],
+    "objective": "Vectors and dot products — demonstrate the concept or technique independently.",
+    "explanation": "A vector is an ordered list. Add coordinatewise; dot product multiplies corresponding coordinates and sums.",
+    "worked": "(2,3)·(4,1)=8+3=11.",
+    "guided": "(1,−2)·(3,4)=3−8 → −5.",
+    "independent": "(2,1)+(3,4) → (5,5).",
+    "generator": "2D/3D small integer vectors, matching dimensions; distinguish dot product scalar from vector sum."
+  },
+  {
+    "id": "X09",
+    "title": "Matrix addition and multiplication",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X08"
+    ],
+    "objective": "Matrix addition and multiplication — demonstrate the concept or technique independently.",
+    "explanation": "Matrices arrange numbers by rows and columns. Add matching entries; product entry is row dot column.",
+    "worked": "[[1,2],[0,1]]×(3,4)=(11,4).",
+    "guided": "[[2,0],[1,3]]×(1,2) → (2,7).",
+    "independent": "[[1,1],[0,2]]×(2,3) → (5,6).",
+    "generator": "Start 2×2 matrix-vector; later small 2×2 products with low burden; require compatible dimensions and labeled cells."
+  },
+  {
+    "id": "X10",
+    "title": "Two-by-two determinants",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X09",
+      "A56"
+    ],
+    "objective": "Two-by-two determinants — demonstrate the concept or technique independently.",
+    "explanation": "For matrix [[a,b],[c,d]], determinant is ad−bc, the signed area scale factor; zero indicates collapse in two dimensions.",
+    "worked": "[[2,1],[3,4]] determinant=8−3=5.",
+    "guided": "[[3,2],[1,4]]: 12−2 → 10.",
+    "independent": "[[1,2],[2,4]] determinant → 0.",
+    "generator": "Entries −5…5; distinguish diagonal products from sums."
+  },
+  {
+    "id": "X11",
+    "title": "Intuitive limits",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "L16",
+      "R19"
+    ],
+    "objective": "Intuitive limits — demonstrate the concept or technique independently.",
+    "explanation": "A limit describes the value approached as input approaches a point, whether or not the function equals that value there.",
+    "worked": "As x→2, x+3→5.",
+    "guided": "As x approaches 0, 2x→0.",
+    "independent": "lim x→3 of 2x+1 → 7.",
+    "generator": "Continuous simple functions; label approach point; teach limit need not equal defined value."
+  },
+  {
+    "id": "X12",
+    "title": "Limits by cancellation",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X11",
+      "L09",
+      "R11"
+    ],
+    "objective": "Limits by cancellation — demonstrate the concept or technique independently.",
+    "explanation": "For a removable 0/0 expression, factor and cancel for nearby nonzero denominator; then take the limit.",
+    "worked": "lim x→2 (x²−4)/(x−2)=lim(x+2)=4.",
+    "guided": "lim x→3 (x²−9)/(x−3) → 6.",
+    "independent": "lim x→1 (x²−1)/(x−1) → 2.",
+    "generator": "Generate cancelable factors, exact symbolic restriction x≠a; distinguish undefined original expression at a from limit."
+  },
+  {
+    "id": "X13",
+    "title": "Rates of change and derivative intuition",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X11",
+      "L18"
+    ],
+    "objective": "Rates of change and derivative intuition — demonstrate the concept or technique independently.",
+    "explanation": "A derivative is the limit of average rate of change over a shrinking interval. A linear function has constant slope.",
+    "worked": "For f(x)=3x+2, all secant slopes equal 3, so derivative is 3.",
+    "guided": "For f(x)=x², secant from x=2 to x=3: (9−4)/1 → 5.",
+    "independent": "Derivative of f(x)=5x−7 → 5.",
+    "generator": "Simple slopes and conceptual questions; do not treat a finite difference as exact derivative of nonlinear f."
+  },
+  {
+    "id": "X14",
+    "title": "Power rule and sums",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X13",
+      "P04",
+      "L07"
+    ],
+    "objective": "Power rule and sums — demonstrate the concept or technique independently.",
+    "explanation": "For positive integer n, derivative of x^n is nx^(n−1); differentiate sums termwise and constants to zero.",
+    "worked": "d/dx(x³+2x)=3x²+2; at x=2 gives 14.",
+    "guided": "Derivative of 4x² at x=3: 8x → 24.",
+    "independent": "d/dx(x²+5) → 2x.",
+    "generator": "Low-degree polynomial, small evaluation point; exact symbolic polynomial validator; avoid negative powers until domain taught."
+  },
+  {
+    "id": "X15",
+    "title": "Product rule",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X14",
+      "L08"
+    ],
+    "objective": "Product rule — demonstrate the concept or technique independently.",
+    "explanation": "Derivative of fg is f'g+fg', not f'g'. Each factor can change.",
+    "worked": "d/dx[x(x+1)]=1(x+1)+x(1)=2x+1.",
+    "guided": "Derivative of x²(x+2): 2x(x+2)+x² → 3x²+4x.",
+    "independent": "At x=1, derivative of x(x+4) → 6.",
+    "generator": "Small polynomial factors, expand or product rule accepted; no large symbolic burden."
+  },
+  {
+    "id": "X16",
+    "title": "Antiderivatives",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X14",
+      "R11"
+    ],
+    "objective": "Antiderivatives — demonstrate the concept or technique independently.",
+    "explanation": "An antiderivative reverses differentiation. For nonnegative integer n, integrate x^n as x^(n+1)/(n+1)+C.",
+    "worked": "An antiderivative of 6x² is 2x³+C.",
+    "guided": "Integrate 4x: 2x²+C.",
+    "independent": "Antiderivative of 3x² → x³+C.",
+    "generator": "Low-degree integer coefficients chosen for simple results; require +C for general antiderivative, not for 'one antiderivative'."
+  },
+  {
+    "id": "X17",
+    "title": "Definite integrals",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X16",
+      "L16"
+    ],
+    "objective": "Definite integrals — demonstrate the concept or technique independently.",
+    "explanation": "A definite integral is signed accumulation. For an antiderivative F, use F(b)−F(a).",
+    "worked": "∫ from 0 to 2 of 2x dx = 2²−0²=4.",
+    "guided": "∫ from 1 to 3 of 2x dx: 9−1 → 8.",
+    "independent": "∫ from 0 to 3 of 2 dx → 6.",
+    "generator": "Small endpoints, low-degree polynomials, exact values; note signed area versus geometric area."
+  },
+  {
+    "id": "X18",
+    "title": "Invariants and reasoning puzzles",
+    "version": 1,
+    "worldId": "X",
+    "prerequisites": [
+      "X06",
+      "F13",
+      "A60",
+      "P12"
+    ],
+    "objective": "Invariants and reasoning puzzles — demonstrate the concept or technique independently.",
+    "explanation": "An invariant is a property that stays unchanged under allowed moves. Parity is often a useful invariant.",
+    "worked": "Starting at even 4, adding 2 repeatedly never makes an odd number.",
+    "guided": "Starting at 7, each move adds or subtracts 2; can you reach 10? → no, parity remains odd.",
+    "independent": "Start 0, add 3 per move: can you reach 10? → no, remains multiple of 3.",
+    "generator": "Generate explicit finite rule or modular invariant; ask yes/no with explanation; avoid open ambiguous puzzles."
+  },
+  {
+    "id": "Q01",
+    "title": "Basic arithmetic benchmark",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "A35",
+      "A46",
+      "A08",
+      "A17"
+    ],
+    "objective": "Basic arithmetic benchmark — demonstrate the concept or technique independently.",
+    "explanation": "Competitive arithmetic combines speed and accuracy; choose the shortest reliable method and avoid guessing.",
+    "worked": "8×7=56; checking recall is quicker than counting.",
+    "guided": "54÷6: retrieve 6×9 → 9.",
+    "independent": "13+28 → 41.",
+    "generator": "Benchmark: fixed distribution of +,−,×,÷, integer results, recorded seed and difficulty; timed only after fluency; compare like-for-like."
+  },
+  {
+    "id": "Q02",
+    "title": "Advanced mental arithmetic benchmark",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "A39",
+      "A54",
+      "P06"
+    ],
+    "objective": "Advanced mental arithmetic benchmark — demonstrate the concept or technique independently.",
+    "explanation": "Recognize structure before calculating: symmetric factors, round offsets and convenient exact divisions.",
+    "worked": "49×51=50²−1=2,499.",
+    "guided": "76×25: 76÷4×100 → 1,900.",
+    "independent": "1,176÷28 → 42.",
+    "generator": "Benchmark: fixed families with matched workload, avoid technique label during test; include taught efficient explanations afterward."
+  },
+  {
+    "id": "Q03",
+    "title": "Rapid fractions and percentage conversion",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "R19",
+      "R20",
+      "R21"
+    ],
+    "objective": "Rapid fractions and percentage conversion — demonstrate the concept or technique independently.",
+    "explanation": "Memorize common anchors and derive less familiar ones by doubling/halving or scaling.",
+    "worked": "11/16 = 0.6875 = 68.75%.",
+    "guided": "3/8 = 37.5%; halve to get 3/16 → 18.75%.",
+    "independent": "7/8 as percent → 87.5%.",
+    "generator": "Fixed denominator set 2,4,5,8,10,16,20,25; exact output format, no recurring decimals required."
+  },
+  {
+    "id": "Q04",
+    "title": "Financial returns",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "R24",
+      "R25"
+    ],
+    "objective": "Financial returns — demonstrate the concept or technique independently.",
+    "explanation": "Return is gain/loss divided by starting value. Consecutive returns multiply wealth factors, not add rates.",
+    "worked": "$100→$120→$108 gives net +8%.",
+    "guided": "$200 increases 10%, then decreases 10% → $198.",
+    "independent": "$80 grows to $100; return → 25%.",
+    "generator": "Educational examples, positive initial amounts, simple exact rates; explicitly state no fees unless given."
+  },
+  {
+    "id": "Q05",
+    "title": "Simple compounding",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "Q04",
+      "P01",
+      "R17"
+    ],
+    "objective": "Simple compounding — demonstrate the concept or technique independently.",
+    "explanation": "With a fixed rate each period, value multiplies by (1+r) each period; repeated growth is multiplicative.",
+    "worked": "$100 at 10% for two periods: 110→121.",
+    "guided": "$200 at 5% for two periods: 210→220.50.",
+    "independent": "$100 at 20% for two periods → $144.",
+    "generator": "2–3 periods, friendly rates; exact decimal or clearly declared approximation; avoid tedious compounding."
+  },
+  {
+    "id": "Q06",
+    "title": "Fair value of uncertain payouts",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "S13",
+      "S14"
+    ],
+    "objective": "Fair value of uncertain payouts — demonstrate the concept or technique independently.",
+    "explanation": "For a risk-neutral one-shot valuation without costs, fair value is expected payout. Actual outcomes may differ.",
+    "worked": "A payout of $100 if a fair coin lands heads has EV $50.",
+    "guided": "Payoff $0 with probability 1/4, $40 otherwise → $30.",
+    "independent": "One fair die pays its face value → $3.50.",
+    "generator": "Small discrete payoff distributions, probabilities sum to one; explain risk-neutral assumption, not investment advice."
+  },
+  {
+    "id": "Q07",
+    "title": "Toy bid/ask and spread",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "Q06",
+      "S02"
+    ],
+    "objective": "Toy bid/ask and spread — demonstrate the concept or technique independently.",
+    "explanation": "A bid is a buy price and ask a sell price from the quote-maker's perspective. Spread=ask−bid; midpoint=(ask+bid)/2.",
+    "worked": "Bid 48, ask 52: spread 4, midpoint 50.",
+    "guided": "Bid 97, ask 103: spread 6, midpoint → 100.",
+    "independent": "Bid 18, ask 22; spread → 4.",
+    "generator": "Toy quotes only, bid≤ask; do not imply midpoint equals fair value; clarify perspective."
+  },
+  {
+    "id": "Q08",
+    "title": "Updating a fair value",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "S08",
+      "S13"
+    ],
+    "objective": "Updating a fair value — demonstrate the concept or technique independently.",
+    "explanation": "Evidence can change event probabilities; recalculate expected payout using the posterior, not the original prior.",
+    "worked": "A $60 binary payout moves from probability 1/2 to 3/4; fair value 30→45.",
+    "guided": "Posterior 2/3 for $90 payout → $60.",
+    "independent": "Payout $80, posterior 1/4 → $20.",
+    "generator": "Give explicit posterior or simple count table; separate conditioning and valuation steps."
+  },
+  {
+    "id": "Q09",
+    "title": "Counting and probability challenge",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "S11",
+      "S12"
+    ],
+    "objective": "Counting and probability challenge — demonstrate the concept or technique independently.",
+    "explanation": "Choose whether order matters, then count equally likely outcomes or multiply conditional probabilities.",
+    "worked": "Choose 2 of 6: 15 unordered pairs.",
+    "guided": "Exactly one head in four independent fair flips: 4/16 → 1/4.",
+    "independent": "Choose 3 of 6 → 20.",
+    "generator": "Benchmark mixed counting and probability templates, no unstated independence; untimed conceptual mode first."
+  },
+  {
+    "id": "Q10",
+    "title": "Risk and variability intuition",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "S17",
+      "S18"
+    ],
+    "objective": "Risk and variability intuition — demonstrate the concept or technique independently.",
+    "explanation": "A higher expected value need not imply lower risk. Compare outcome spread separately from mean.",
+    "worked": "Sure $10 versus equal chance $0 or $20: same mean, second has variance 100.",
+    "guided": "Sure $5 versus 50% $0/50% $10: same mean, which has more spread? → lottery.",
+    "independent": "Which has larger variance: sure 7 or equally likely 6,8? → second.",
+    "generator": "Conceptual toy distributions, no recommendations about real trading; distinguish expected payoff and risk."
+  },
+  {
+    "id": "Q11",
+    "title": "Structured estimation challenge",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "N10",
+      "S09"
+    ],
+    "objective": "Structured estimation challenge — demonstrate the concept or technique independently.",
+    "explanation": "Break a large uncertain quantity into smaller factors and sanity-check the order of magnitude.",
+    "worked": "If 1,000 people each buy 2 drinks/week, estimate 2,000 drinks/week.",
+    "guided": "500 households × 3 people × 2 trips/day → 3,000 trips/day.",
+    "independent": "200 rooms × 4 chairs → 800 chairs.",
+    "generator": "Fixed assumptions for auto-grade, rubric for free-form estimates; don't reward exact guesses with unsupported precision."
+  },
+  {
+    "id": "Q12",
+    "title": "Mixed quantitative assessment",
+    "version": 1,
+    "worldId": "Q",
+    "prerequisites": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q06",
+      "Q09",
+      "Q11"
+    ],
+    "objective": "Mixed quantitative assessment — demonstrate the concept or technique independently.",
+    "explanation": "Switch between arithmetic, probability, estimation and expected value by identifying the underlying structure first.",
+    "worked": "17% of 200 = 34; 3/8 of 80=30; EV of $60 at 1/3=$20.",
+    "guided": "Select model: two independent fair heads → 1/4.",
+    "independent": "If 40% chance of $50 and otherwise zero, EV → $20.",
+    "generator": "Benchmark with fixed mode/duration, calibrated question mix, correct/minute and accuracy; generic quant training, not firm-specific imitation. Allow configurable wrong-answer penalty stated before start."
+  },
+  {
+    "id": "M01",
+    "title": "Forward digit recall",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [],
+    "objective": "Forward digit recall — demonstrate the concept or technique independently.",
+    "explanation": "Group digits into small chunks, rehearse in order, then reproduce exactly. This measures this specific recall task, not intelligence.",
+    "worked": "Show 4,7,2; hide; reproduce 472.",
+    "guided": "Show 8,1,5; hide; reproduce 815.",
+    "independent": "Show 6,0,3; hide → 603.",
+    "generator": "Memory: seeded digit strings length 3–12, fixed display duration and no repeats of same sequence within session; preserve leading zeros; adjust length only after accuracy."
+  },
+  {
+    "id": "M02",
+    "title": "Reverse digit recall",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M01"
+    ],
+    "objective": "Reverse digit recall — demonstrate the concept or technique independently.",
+    "explanation": "Hold the sequence, then retrieve it from last to first. Start with short strings and expand gradually.",
+    "worked": "Show 2,9,4; reverse → 492.",
+    "guided": "Show 5,1,8; reverse → 815.",
+    "independent": "Show 3,0,7; reverse → 703.",
+    "generator": "Memory: length 2–10, hide before response; exact string comparison; do not allow display during response."
+  },
+  {
+    "id": "M03",
+    "title": "Running total",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M01",
+      "A01",
+      "A12"
+    ],
+    "objective": "Running total — demonstrate the concept or technique independently.",
+    "explanation": "Keep one current total in mind and update it after each displayed number; discard old values once used.",
+    "worked": "Start 0: +5,+3,−2 → 6.",
+    "guided": "Start 0: +7,+4,−3 → 8.",
+    "independent": "Start 0: +17,−8,+24,−13 → 20.",
+    "generator": "Memory: display one signed step at a time; initially ensure nonnegative intermediates; harder signed values only after A56; time between stimuli fixed per difficulty."
+  },
+  {
+    "id": "M04",
+    "title": "Flash arithmetic",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M03",
+      "A08",
+      "A17"
+    ],
+    "objective": "Flash arithmetic — demonstrate the concept or technique independently.",
+    "explanation": "When operands disappear, retain the current expression or partial result. Solve only after the final display.",
+    "worked": "Show 24 then +13 then −5, hide → 32.",
+    "guided": "Show 36, +9, −4 → 41.",
+    "independent": "Show 18, +27, −6 → 39.",
+    "generator": "Memory: 2–5 frames, ≤2 digit operands, adaptive exposure; store correctness and exposure duration separately from response time."
+  },
+  {
+    "id": "M05",
+    "title": "Holding intermediate results",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M03",
+      "A36"
+    ],
+    "objective": "Holding intermediate results — demonstrate the concept or technique independently.",
+    "explanation": "Compute each sub-result and retain it until the final instruction combines them. Use short verbal chunks.",
+    "worked": "First 7×8=56; then 3×6=18; add → 74.",
+    "guided": "First 4×9=36, then 5×4=20; add → 56.",
+    "independent": "Compute 6×7 and 8×3, then add → 66.",
+    "generator": "Memory: two independent results, hide prompts between stages, exact final answer; diagnostic optional intermediate recall to identify lost value."
+  },
+  {
+    "id": "M06",
+    "title": "Digit positions and visualization",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M01",
+      "F09"
+    ],
+    "objective": "Digit positions and visualization — demonstrate the concept or technique independently.",
+    "explanation": "Represent digits by named positions. Retrieve a requested position or rearrange them after the number disappears.",
+    "worked": "Show 583; tens digit is 8.",
+    "guided": "Show 7249; hundreds digit → 2.",
+    "independent": "Show 4062; tens digit → 6.",
+    "generator": "Memory: length 3–6, no leading zero for place-value numbers; hide before asking position; distinguish place from index."
+  },
+  {
+    "id": "M07",
+    "title": "Dual running totals",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M05",
+      "A12"
+    ],
+    "objective": "Dual running totals — demonstrate the concept or technique independently.",
+    "explanation": "Maintain two labeled totals, updating only the named one. Group by label instead of treating all updates as one stream.",
+    "worked": "A=0,B=0; A+4,B+6,A+3 → A=7,B=6.",
+    "guided": "A=0,B=0; A+5,B+2,B+4 → A=5,B=6.",
+    "independent": "A=0,B=0; A+3,B+7,A+2,B−1 → A=5,B=6.",
+    "generator": "Memory: two labels, 3–8 steps, small nonnegative totals initially; two-field answer; record which stream failed."
+  },
+  {
+    "id": "M08",
+    "title": "Delayed answer retention",
+    "version": 1,
+    "worldId": "M",
+    "prerequisites": [
+      "M05",
+      "A08",
+      "A17"
+    ],
+    "objective": "Delayed answer retention — demonstrate the concept or technique independently.",
+    "explanation": "Solve a first problem, retain its answer while solving a second, then report both in order.",
+    "worked": "First 7×6=42; second 15+8=23; report 42,23.",
+    "guided": "First 8×4, second 26−9 → 32,17.",
+    "independent": "First 6×9, second 19+6 → 54,25.",
+    "generator": "Memory: fixed retention interval and distractor workload; two-field answer, score each separately; do not infer broad cognitive transfer."
+  }
+]

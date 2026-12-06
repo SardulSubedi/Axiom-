@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Axiom",
+    "slug": "axiom",
+    "version": "0.1.0",
+    "scheme": "axiom",
+    "icon": "./assets/axiom-icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#000000",
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.axiom.math",
+      "allowBackup": false,
+      "adaptiveIcon": { "foregroundImage": "./assets/axiom-adaptive-icon.png", "backgroundColor": "#101010" }
+    },
+    "ios": { "bundleIdentifier": "com.axiom.math" },
+    "web": { "bundler": "metro", "output": "single" }
+  }
+}
