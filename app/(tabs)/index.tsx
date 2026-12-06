@@ -1,3 +1,4 @@
+import Constants from 'expo-constants';
 import { router } from 'expo-router';
 import { ArrowUpRight, BookOpen, Brain, ChevronRight, Clock3, Flame, Settings, Sigma } from 'lucide-react-native';
 import { StyleSheet, View, useWindowDimensions } from 'react-native';
@@ -11,6 +12,7 @@ import { recommendedLesson, reviewSkills } from '../../src/training-plan';
 import { Button, Copy, IconButton, Meter, Panel, Row, Screen, Section, Target, TopBar } from '../../src/ui';
 
 const dateFormat = new Intl.DateTimeFormat(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+const isTesting = Constants.expoConfig?.extra?.variant === 'testing';
 const practice = [
   { title: 'Mental math', detail: 'Arithmetic drills', Icon: Sigma, open: () => router.navigate('/train') },
   { title: 'Memory lab', detail: 'Recall exercises', Icon: Brain, open: () => router.push('/memory') },
@@ -47,7 +49,9 @@ export default function Home() {
       <TopBar>
         <Wordmark />
         <View style={styles.headerActions}>
-          <Copy variant="label" tone="muted" style={styles.date}>{dateFormat.format(today)}</Copy>
+          {isTesting
+            ? <Copy variant="label" tone="secondary">Testing</Copy>
+            : <Copy variant="label" tone="muted" style={styles.date}>{dateFormat.format(today)}</Copy>}
           <IconButton label="Settings" icon={Settings} onPress={() => router.push('/settings')} />
         </View>
       </TopBar>
